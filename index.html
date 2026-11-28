@@ -1,58 +1,237 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Two-Key Support</title>
+<title>Two-Key: the shared photo album you can only open together</title>
+<meta name="description" content="A shared photo album for couples and friend groups that stays sealed until you're back in the same place. Take photos now, see them together. Private, end-to-end encrypted, coming soon to iPhone.">
+<link rel="canonical" href="https://willproj.github.io/two-key/">
+<meta name="theme-color" content="#F5F1EA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121110" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Two-Key">
+<meta property="og:title" content="Two-Key: the photo album you can only open together">
+<meta property="og:description" content="Take photos now. See them when you're back together. A shared album for couples and friend groups.">
+<meta property="og:url" content="https://willproj.github.io/two-key/">
+<meta property="og:image" content="https://willproj.github.io/two-key/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "Two-Key",
+      "url": "https://willproj.github.io/two-key/"
+    },
+    {
+      "@type": "MobileApplication",
+      "name": "Two-Key",
+      "operatingSystem": "iOS 17 or later",
+      "applicationCategory": "PhotographyApplication",
+      "description": "A shared photo album for couples and friend groups that only opens when enough of you are together. Photos are end-to-end encrypted and sealed until you meet.",
+      "url": "https://willproj.github.io/two-key/",
+      "image": "https://willproj.github.io/two-key/img/icon-512.png",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "How does a Two-Key album open?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Every member's phone holds a piece of the album's key. When enough of you are in the same place with the app open, the pieces combine and the album opens on everyone's phone. When you go your separate ways, it locks again." } },
+        { "@type": "Question", "name": "Can anyone see my photos, including Two-Key?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Photos are encrypted on your phone the moment you take them and only ever go directly to the other members' phones. Two-Key has no servers and never sees them." } },
+        { "@type": "Question", "name": "Is Two-Key free?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Two-Key is free to download and use." } },
+        { "@type": "Question", "name": "Is Two-Key on Android?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Not yet. Two-Key is coming to iPhone first, and Android is on the way." } }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="./" aria-label="Two-Key home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="7.5" cy="12" r="3.5"/><path d="M11 12h10M17 12v3M20 12v2"/></svg>
+      Two-Key
+    </a>
+    <nav aria-label="Main">
+      <a href="#how-it-works">How it works</a>
+      <a class="optional" href="#privacy">Privacy</a>
+      <a href="support.html">Help</a>
+    </nav>
+  </div>
+</header>
+
 <main>
-  <p class="mark">Two-Key</p>
-  <h1>Photos you open together</h1>
-  <p>A shared album for your partner or your friends, with one rule: it only opens when you're in the same place.</p>
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">For couples and friend groups</p>
+        <h1>The photo album you can only open together.</h1>
+        <p class="lede">Take photos now. See them when you're back in the same place. Two-Key keeps every shot sealed until enough of you meet up, then opens on everyone's phone at once.</p>
+        <div class="cta">
+          <span class="pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>
+            Coming soon to iPhone
+          </span>
+          <a class="button secondary" href="#how-it-works">See how it works</a>
+        </div>
+      </div>
+      <div class="phone" role="img" aria-label="The Two-Key app showing a sealed album called Lisbon with 23 photos waiting, which opens when any 3 of 4 friends are together">
+        <div class="title">Lisbon</div>
+        <div class="sub">With Sam, Jo + 1</div>
+        <div class="rule">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+          Opens when any 3 of 4 are together
+        </div>
+        <div class="count"><b>23</b><span>photos waiting</span></div>
+        <div class="tiles" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+        <div class="open">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="9" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="10" r="2.5"/><path d="M15.5 14.5A4.5 4.5 0 0 1 21 19"/></svg>
+          Open together
+        </div>
+      </div>
+    </div>
+  </section>
 
-  <h2>Help</h2>
-  <details>
-    <summary>How do I make an album?</summary>
-    <p>Everyone who'll be in it needs to be together. Tap <em>Create album</em>, and everyone else taps <em>Join with a code</em> and scans the code on your screen. Check the six-digit codes match on both phones.</p>
-  </details>
-  <details>
-    <summary>How do we open it?</summary>
-    <p>Get together, open the album on each phone and tap <em>Open together</em>. Keep Wi-Fi and Bluetooth on. It opens once enough of you are there, and locks again when people leave.</p>
-  </details>
-  <details>
-    <summary>It's not finding the other phones</summary>
-    <p>Stand close together, keep both screens on with the album open, and check Wi-Fi and Bluetooth are on (you don't need to be connected to a network). If iOS asked to allow local network access, make sure you allowed it in Settings › Two-Key.</p>
-  </details>
-  <details>
-    <summary>I got a new phone</summary>
-    <p>If you saved your recovery code, sign in with the same Apple ID with iCloud Keychain on, install Two-Key and tap <em>New phone? Restore your albums</em>. Without the code, nobody can recover your albums, including us.</p>
-  </details>
-  <details>
-    <summary>Can I delete a photo?</summary>
-    <p>Yes, any photo you added. Open the album together, open the photo and tap the bin. It's removed from the other phones the next time you're together.</p>
-  </details>
-  <details>
-    <summary>What's a film roll?</summary>
-    <p>Like a disposable camera: choose 12, 24 or 36 shots for an album (in the album's ⋯ menu). When they're used up, the roll "develops" the next time you're together, and you get a fresh one.</p>
-  </details>
-  <details>
-    <summary>Can I write a note?</summary>
-    <p>Yes. Tap <em>Note</em> in an album. It's sealed straight away and opens with the album, just like a photo.</p>
-  </details>
-  <details>
-    <summary>Can I keep a photo?</summary>
-    <p>While the album is open together, open a photo and tap the download button to save it to your Photos. Everyone there is told it was saved.</p>
-  </details>
-  <details>
-    <summary>Is it on Android?</summary>
-    <p>Not yet. It's on the way.</p>
-  </details>
+  <section id="how-it-works">
+    <div class="wrap">
+      <p class="eyebrow">How it works</p>
+      <h2>Shoot apart. Open together.</h2>
+      <div class="grid-3">
+        <div class="card">
+          <div class="step-number">1</div>
+          <h3>Make it in person</h3>
+          <p>Whoever starts the album shows a code. Everyone who's there scans it. Only people who were physically there can ever be in it.</p>
+        </div>
+        <div class="card">
+          <div class="step-number">2</div>
+          <h3>Add photos any time</h3>
+          <p>Take them with the built-in camera or add them from your library. They're sealed straight away. Not even you can peek.</p>
+        </div>
+        <div class="card">
+          <div class="step-number">3</div>
+          <h3>Meet up to unlock</h3>
+          <p>When enough of you are together, the album opens on everyone's phone and shows what's new. Go your separate ways and it locks again.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-  <h2>Contact</h2>
-  <p>Something not working, or got a question? <a href="https://github.com/willproj/two-key/issues">Open an issue on GitHub</a>. Issues are public, so please don't include personal details or photos.</p>
-  <p><a href="privacy.html">Privacy policy</a></p>
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">What's inside</p>
+      <h2>Small things that make it feel like film.</h2>
+      <div class="grid-2">
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-2.5h6L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
+          <h3>A digicam camera</h3>
+          <p>A warm, grainy early-2000s look at your iPhone's full resolution, on every lens. Add the glowing orange date if you like.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 4v16M16 4v16M4 9h4M4 15h4M16 9h4M16 15h4"/></svg></div>
+          <h3>Film roll mode</h3>
+          <p>Give yourself 12, 24 or 36 shots for a trip, like a disposable camera. The roll develops when you're back together.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="6" width="17" height="12" rx="2"/><path d="m4 7 8 6 8-6"/></svg></div>
+          <h3>Sealed notes</h3>
+          <p>Write a few lines for when you're back. They open with the photos, signed and dated.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="9" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="10" r="2.5"/><path d="M15.5 14.5A4.5 4.5 0 0 1 21 19"/></svg></div>
+          <h3>Your rule</h3>
+          <p>Two of you, or a group of up to 8. Open when everyone's there, or when any 3 of 5 are.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">Made for</p>
+      <h2>Trips, distance and the reunion you keep planning.</h2>
+      <div class="grid-3">
+        <a class="card" href="shared-trip-album/">
+          <h3>Friends' trips</h3>
+          <p>Everyone shoots, nobody sees until you're home and together. One album, the whole group's view of the trip.</p>
+          <span class="more">Shared trip albums →</span>
+        </a>
+        <a class="card" href="long-distance-photo-app/">
+          <h3>Long distance</h3>
+          <p>Fill an album while you're apart and open it the moment you're back in the same room.</p>
+          <span class="more">For long-distance couples →</span>
+        </a>
+        <a class="card" href="disposable-camera-app/">
+          <h3>Nights out</h3>
+          <p>The disposable-camera feeling, without the wait for prints or the cost of film.</p>
+          <span class="more">A disposable camera app →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="privacy">
+    <div class="wrap">
+      <div class="band">
+        <h2>Private by design, not by promise.</h2>
+        <p>The album is locked with a key that's split between your phones. Nobody can open it alone, and there's no server for it to leak from.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>End-to-end encrypted the moment a photo is taken</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>No accounts, no servers, no ads</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Photos travel straight from phone to phone when you meet</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Hidden from screen recordings, and everyone's told about screenshots</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="narrow">
+      <h2>Questions</h2>
+      <details>
+        <summary>How does a Two-Key album open?</summary>
+        <p>Every member's phone holds a piece of the album's key. When enough of you are in the same place with the app open, the pieces combine and the album opens on everyone's phone. When you go your separate ways, it locks again.</p>
+      </details>
+      <details>
+        <summary>Can anyone see my photos, including Two-Key?</summary>
+        <p>No. Photos are encrypted on your phone the moment you take them and only ever go directly to the other members' phones. Two-Key has no servers and never sees them.</p>
+      </details>
+      <details>
+        <summary>Is it free?</summary>
+        <p>Yes. Two-Key is free to download and use.</p>
+      </details>
+      <details>
+        <summary>Is it on Android?</summary>
+        <p>Not yet. Two-Key is coming to iPhone first, and Android is on the way.</p>
+      </details>
+      <details>
+        <summary>Who is it for?</summary>
+        <p>Couples and friend groups aged 18 and over.</p>
+      </details>
+    </div>
+  </section>
 </main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Two-Key</span>
+    <a href="support.html">Help</a>
+    <a href="privacy.html">Privacy</a>
+    <span class="spacer"></span>
+    <span>Photos you open together</span>
+  </div>
+</footer>
 </body>
 </html>
