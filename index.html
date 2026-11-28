@@ -1,17 +1,28 @@
 <!doctype html>
-<html lang="en-GB">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Two-Key: the shared photo album you can only open together</title>
 <meta name="description" content="A shared photo album for couples and friend groups that stays sealed until you're back in the same place. Take photos now, see them together. Private, end-to-end encrypted, coming soon to iPhone.">
 <link rel="canonical" href="https://willproj.github.io/two-key/">
+<link rel="alternate" hreflang="en" href="https://willproj.github.io/two-key/">
+<link rel="alternate" hreflang="es" href="https://willproj.github.io/two-key/es/">
+<link rel="alternate" hreflang="fr" href="https://willproj.github.io/two-key/fr/">
+<link rel="alternate" hreflang="de" href="https://willproj.github.io/two-key/de/">
+<link rel="alternate" hreflang="it" href="https://willproj.github.io/two-key/it/">
+<link rel="alternate" hreflang="pt-BR" href="https://willproj.github.io/two-key/pt-br/">
+<link rel="alternate" hreflang="ja" href="https://willproj.github.io/two-key/ja/">
+<link rel="alternate" hreflang="ko" href="https://willproj.github.io/two-key/ko/">
+<link rel="alternate" hreflang="zh-Hant" href="https://willproj.github.io/two-key/zh-hant/">
+<link rel="alternate" hreflang="x-default" href="https://willproj.github.io/two-key/">
 <meta name="theme-color" content="#F5F1EA" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#121110" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="img/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="img/icon-180.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Two-Key">
+<meta property="og:locale" content="en_GB">
 <meta property="og:title" content="Two-Key: the photo album you can only open together">
 <meta property="og:description" content="Take photos now. See them when you're back together. A shared album for couples and friend groups.">
 <meta property="og:url" content="https://willproj.github.io/two-key/">
@@ -24,32 +35,27 @@
 {
   "@context": "https://schema.org",
   "@graph": [
-    {
-      "@type": "WebSite",
-      "name": "Two-Key",
-      "url": "https://willproj.github.io/two-key/"
-    },
+    { "@type": "WebSite", "name": "Two-Key", "url": "https://willproj.github.io/two-key/", "inLanguage": "en" },
     {
       "@type": "MobileApplication",
       "name": "Two-Key",
       "operatingSystem": "iOS 17 or later",
       "applicationCategory": "PhotographyApplication",
-      "description": "A shared photo album for couples and friend groups that only opens when enough of you are together. Photos are end-to-end encrypted and sealed until you meet.",
+      "description": "A shared photo album for couples and friend groups that stays sealed until you're back in the same place. Take photos now, see them together. Private, end-to-end encrypted, coming soon to iPhone.",
       "url": "https://willproj.github.io/two-key/",
       "image": "https://willproj.github.io/two-key/img/icon-512.png",
+      "inLanguage": "en",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP" }
     },
     {
       "@type": "FAQPage",
+      "inLanguage": "en",
       "mainEntity": [
-        { "@type": "Question", "name": "How does a Two-Key album open?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Every member's phone holds a piece of the album's key. When enough of you are in the same place with the app open, the pieces combine and the album opens on everyone's phone. When you go your separate ways, it locks again." } },
-        { "@type": "Question", "name": "Can anyone see my photos, including Two-Key?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No. Photos are encrypted on your phone the moment you take them and only ever go directly to the other members' phones. Two-Key has no servers and never sees them." } },
-        { "@type": "Question", "name": "Is Two-Key free?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Two-Key is free to download and use." } },
-        { "@type": "Question", "name": "Is Two-Key on Android?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Not yet. Two-Key is coming to iPhone first, and Android is on the way." } }
+        { "@type": "Question", "name": "How does a Two-Key album open?", "acceptedAnswer": { "@type": "Answer", "text": "Every member's phone holds a piece of the album's key. When enough of you are in the same place with the app open, the pieces combine and the album opens on everyone's phone. When you go your separate ways, it locks again." } },
+        { "@type": "Question", "name": "Can anyone see my photos, including Two-Key?", "acceptedAnswer": { "@type": "Answer", "text": "No. Photos are encrypted on your phone the moment you take them and only ever go directly to the other members' phones. Two-Key has no servers and never sees them." } },
+        { "@type": "Question", "name": "Is it free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Two-Key is free to download and use." } },
+        { "@type": "Question", "name": "Is it on Android?", "acceptedAnswer": { "@type": "Answer", "text": "Not yet. Two-Key is coming to iPhone first, and Android is on the way." } },
+        { "@type": "Question", "name": "Who is it for?", "acceptedAnswer": { "@type": "Answer", "text": "Couples and friend groups aged 18 and over." } }
       ]
     }
   ]
@@ -59,10 +65,7 @@
 <body>
 <header class="site-header">
   <div class="wrap">
-    <a class="wordmark" href="./" aria-label="Two-Key home">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="7.5" cy="12" r="3.5"/><path d="M11 12h10M17 12v3M20 12v2"/></svg>
-      Two-Key
-    </a>
+    <a class="wordmark" href="./" aria-label="Two-Key"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="7.5" cy="12" r="3.5"/><path d="M11 12h10M17 12v3M20 12v2"/></svg>Two-Key</a>
     <nav aria-label="Main">
       <a href="#how-it-works">How it works</a>
       <a class="optional" href="#privacy">Privacy</a>
@@ -79,28 +82,17 @@
         <h1>The photo album you can only open together.</h1>
         <p class="lede">Take photos now. See them when you're back in the same place. Two-Key keeps every shot sealed until enough of you meet up, then opens on everyone's phone at once.</p>
         <div class="cta">
-          <span class="pill">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>
-            Coming soon to iPhone
-          </span>
+          <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>Coming soon to iPhone</span>
           <a class="button secondary" href="#how-it-works">See how it works</a>
         </div>
       </div>
       <div class="phone" role="img" aria-label="The Two-Key app showing a sealed album called Lisbon with 23 photos waiting, which opens when any 3 of 4 friends are together">
         <div class="title">Lisbon</div>
         <div class="sub">With Sam, Jo + 1</div>
-        <div class="rule">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
-          Opens when any 3 of 4 are together
-        </div>
+        <div class="rule"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Opens when any 3 of 4 are together</div>
         <div class="count"><b>23</b><span>photos waiting</span></div>
-        <div class="tiles" aria-hidden="true">
-          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-        </div>
-        <div class="open">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="9" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="10" r="2.5"/><path d="M15.5 14.5A4.5 4.5 0 0 1 21 19"/></svg>
-          Open together
-        </div>
+        <div class="tiles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="9" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="10" r="2.5"/><path d="M15.5 14.5A4.5 4.5 0 0 1 21 19"/></svg>Open together</div>
       </div>
     </div>
   </section>
@@ -178,6 +170,21 @@
           <p>The disposable-camera feeling, without the wait for prints or the cost of film.</p>
           <span class="more">A disposable camera app →</span>
         </a>
+        <a class="card" href="hen-and-stag-do-photos/">
+          <h3>Hen and stag dos</h3>
+          <p>A disposable-camera weekend on your phones. Nothing gets posted, and it all opens at the reunion.</p>
+          <span class="more">For hens and stags →</span>
+        </a>
+        <a class="card" href="festival-photo-album/">
+          <h3>Festivals</h3>
+          <p>Shoot all weekend, see nothing, then open the whole group's festival together on the way home.</p>
+          <span class="more">Festival photo albums →</span>
+        </a>
+        <a class="card" href="digicam-camera-app/">
+          <h3>The digicam look</h3>
+          <p>Warm, grainy early-2000s photos straight from the camera, with the orange date if you want it.</p>
+          <span class="more">A digicam camera app →</span>
+        </a>
       </div>
     </div>
   </section>
@@ -232,6 +239,7 @@
     <span class="spacer"></span>
     <span>Photos you open together</span>
   </div>
+  <div class="wrap"><nav class="languages" aria-label="Language"><span aria-current="true">English</span><a href="es/" hreflang="es" lang="es">Español</a><a href="fr/" hreflang="fr" lang="fr">Français</a><a href="de/" hreflang="de" lang="de">Deutsch</a><a href="it/" hreflang="it" lang="it">Italiano</a><a href="pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="ja/" hreflang="ja" lang="ja">日本語</a><a href="ko/" hreflang="ko" lang="ko">한국어</a><a href="zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></nav></div>
 </footer>
 </body>
 </html>

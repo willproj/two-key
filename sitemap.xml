@@ -1,9 +1,161 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://willproj.github.io/two-key/</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://willproj.github.io/two-key/shared-trip-album/</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://willproj.github.io/two-key/long-distance-photo-app/</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://willproj.github.io/two-key/disposable-camera-app/</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://willproj.github.io/two-key/support.html</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://willproj.github.io/two-key/privacy.html</loc><lastmod>2026-11-28</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://willproj.github.io/two-key/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://willproj.github.io/two-key/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://willproj.github.io/two-key/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://willproj.github.io/two-key/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://willproj.github.io/two-key/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://willproj.github.io/two-key/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://willproj.github.io/two-key/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://willproj.github.io/two-key/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://willproj.github.io/two-key/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://willproj.github.io/two-key/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://willproj.github.io/two-key/"/>
+  </url>
+  <url>
+    <loc>https://willproj.github.io/two-key/es/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://willproj.github.io/two-key/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://willproj.github.io/two-key/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://willproj.github.io/two-key/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://willproj.github.io/two-key/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://willproj.github.io/two-key/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://willproj.github.io/two-key/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://willproj.github.io/two-key/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://willproj.github.io/two-key/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://willproj.github.io/two-key/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://willproj.github.io/two-key/"/>
+  </url>
+  <url>
+    <loc>https://willproj.github.io/two-key/fr/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://willproj.github.io/two-key/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://willproj.github.io/two-key/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://willproj.github.io/two-key/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://willproj.github.io/two-key/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://willproj.github.io/two-key/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://willproj.github.io/two-key/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://willproj.github.io/two-key/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://willproj.github.io/two-key/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://willproj.github.io/two-key/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://willproj.github.io/two-key/"/>
+  </url>
+  <url>
+    <loc>https://willproj.github.io/two-key/de/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://willproj.github.io/two-key/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://willproj.github.io/two-key/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://willproj.github.io/two-key/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://willproj.github.io/two-key/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://willproj.github.io/two-key/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://willproj.github.io/two-key/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://willproj.github.io/two-key/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://willproj.github.io/two-key/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://willproj.github.io/two-key/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://willproj.github.io/two-key/"/>
+  </url>
+  <url>
+    <loc>https://willproj.github.io/two-key/it/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://willproj.github.io/two-key/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://willproj.github.io/two-key/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://willproj.github.io/two-key/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://willproj.github.io/two-key/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://willproj.github.io/two-key/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://willproj.github.io/two-key/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://willproj.github.io/two-key/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://willproj.github.io/two-key/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://willproj.github.io/two-key/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://willproj.github.io/two-key/"/>
+  </url>
+  <url>
+    <loc>https://willproj.github.io/two-key/pt-br/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://willproj.github.io/two-key/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://willproj.github.io/two-key/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://willproj.github.io/two-key/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://willproj.github.io/two-key/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://willproj.github.io/two-key/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://willproj.github.io/two-key/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://willproj.github.io/two-key/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://willproj.github.io/two-key/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://willproj.github.io/two-key/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://willproj.github.io/two-key/"/>
+  </url>
+  <url>
+    <loc>https://willproj.github.io/two-key/ja/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://willproj.github.io/two-key/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://willproj.github.io/two-key/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://willproj.github.io/two-key/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://willproj.github.io/two-key/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://willproj.github.io/two-key/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://willproj.github.io/two-key/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://willproj.github.io/two-key/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://willproj.github.io/two-key/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://willproj.github.io/two-key/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://willproj.github.io/two-key/"/>
+  </url>
+  <url>
+    <loc>https://willproj.github.io/two-key/ko/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://willproj.github.io/two-key/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://willproj.github.io/two-key/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://willproj.github.io/two-key/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://willproj.github.io/two-key/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://willproj.github.io/two-key/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://willproj.github.io/two-key/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://willproj.github.io/two-key/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://willproj.github.io/two-key/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://willproj.github.io/two-key/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://willproj.github.io/two-key/"/>
+  </url>
+  <url>
+    <loc>https://willproj.github.io/two-key/zh-hant/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://willproj.github.io/two-key/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://willproj.github.io/two-key/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://willproj.github.io/two-key/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://willproj.github.io/two-key/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://willproj.github.io/two-key/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://willproj.github.io/two-key/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://willproj.github.io/two-key/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://willproj.github.io/two-key/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://willproj.github.io/two-key/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://willproj.github.io/two-key/"/>
+  </url>
+  <url>
+    <loc>https://willproj.github.io/two-key/shared-trip-album/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://willproj.github.io/two-key/long-distance-photo-app/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://willproj.github.io/two-key/disposable-camera-app/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://willproj.github.io/two-key/hen-and-stag-do-photos/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://willproj.github.io/two-key/festival-photo-album/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://willproj.github.io/two-key/digicam-camera-app/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://willproj.github.io/two-key/support.html</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://willproj.github.io/two-key/privacy.html</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
 </urlset>

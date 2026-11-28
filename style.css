@@ -152,10 +152,16 @@ a.card .more { color: var(--accent); font-weight: 600; font-size: 15px; margin-t
 /* FAQ */
 details { border-top: 1px solid var(--hairline); padding: 14px 0; }
 details:last-of-type { border-bottom: 1px solid var(--hairline); }
-summary { cursor: pointer; font-weight: 600; list-style-position: outside; }
+summary { cursor: pointer; font-weight: 600; list-style-position: inside; }
 details p { margin: 10px 0 2px; color: var(--muted); }
 
 /* Article pages */
 .article-cta { margin: 36px 0 8px; padding: 24px; border-radius: 22px; background: var(--surface); border: 1px solid var(--hairline); }
 .article-cta p { color: var(--muted); }
 .related { margin-top: 36px; font-size: 15px; }
+
+/* Language list in the footer */
+.languages { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 14px; font-size: 13px; }
+.languages a { color: var(--muted); text-decoration: none; }
+.languages a:hover { color: var(--ink); text-decoration: underline; }
+.languages [aria-current] { color: var(--ink); font-weight: 600; }
