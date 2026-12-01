@@ -4,7 +4,9 @@ The website for the Two-Key iPhone app, served with GitHub Pages:
 https://willproj.github.io/two-key/
 
 - `index.html` and `es/`, `fr/`, `de/`, `it/`, `pt-br/`, `ja/`, `ko/`, `zh-hant/`: the home page in each language
-- `shared-trip-album/`, `long-distance-photo-app/`, `disposable-camera-app/`, `hen-and-stag-do-photos/`, `festival-photo-album/`, `digicam-camera-app/`: pages for specific searches
+- `shared-trip-album/`, `long-distance-photo-app/`, `disposable-camera-app/`, `hen-and-stag-do-photos/`, `festival-photo-album/`, `digicam-camera-app/`, `private-shared-photo-album/`, `photo-time-capsule-app/`, `couples-photo-app/`, `icloud-shared-album-alternative/`: pages for specific searches
+- `es/`, `fr/`, `de/`, `pt-br/` and `ja/` also have translated versions of the trip album and disposable camera pages
+- `ce0edaf2b7a7c1c66d98a232a3dd5ea9.txt`: the IndexNow key, so Bing can be told when pages change
 - `support.html`: help (linked from the app)
 - `privacy.html`: privacy policy (linked from the app and the App Store)
 

@@ -165,3 +165,14 @@ details p { margin: 10px 0 2px; color: var(--muted); }
 .languages a { color: var(--muted); text-decoration: none; }
 .languages a:hover { color: var(--ink); text-decoration: underline; }
 .languages [aria-current] { color: var(--ink); font-weight: 600; }
+
+/* Breadcrumb and comparison table on article pages */
+.breadcrumb { font-size: 15px; font-weight: 600; color: var(--accent); margin: 0 0 8px; }
+.breadcrumb a { text-decoration: none; }
+.breadcrumb a:hover { text-decoration: underline; }
+main.narrow .article-cta h2 { font-size: 21px; margin: 0 0 6px; }
+.table-scroll { overflow-x: auto; margin: 8px 0 14px; }
+.compare { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 520px; }
+.compare th, .compare td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--hairline); }
+.compare thead th { font-weight: 600; color: var(--muted); }
+.compare tbody th { font-weight: 600; width: 28%; }

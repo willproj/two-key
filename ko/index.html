@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Two-Key: 함께 있을 때만 열리는 공유 사진 앨범</title>
 <meta name="description" content="연인과 친구들을 위한 공유 사진 앨범. 같은 곳에 다시 모일 때까지 봉인돼 있어요. 지금 찍고, 함께 모여서 보세요. 종단간 암호화로 프라이빗하게. iPhone에 곧 출시돼요.">
+<meta name="robots" content="max-image-preview:large">
 <link rel="canonical" href="https://willproj.github.io/two-key/ko/">
 <link rel="alternate" hreflang="en" href="https://willproj.github.io/two-key/">
 <link rel="alternate" hreflang="es" href="https://willproj.github.io/two-key/es/">
@@ -29,33 +30,132 @@
 <meta property="og:image" content="https://willproj.github.io/two-key/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Two-Key: the photo album you can only open together">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../style.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
-    { "@type": "WebSite", "name": "Two-Key", "url": "https://willproj.github.io/two-key/", "inLanguage": "ko" },
+    {
+      "@type": "Organization",
+      "@id": "https://willproj.github.io/two-key/#organization",
+      "name": "Two-Key",
+      "url": "https://willproj.github.io/two-key/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://willproj.github.io/two-key/img/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/willproj/two-key"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://willproj.github.io/two-key/#website",
+      "name": "Two-Key",
+      "url": "https://willproj.github.io/two-key/",
+      "publisher": {
+        "@id": "https://willproj.github.io/two-key/#organization"
+      },
+      "inLanguage": [
+        "en",
+        "es",
+        "fr",
+        "de",
+        "it",
+        "pt-BR",
+        "ja",
+        "ko",
+        "zh-Hant"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://willproj.github.io/two-key/ko/#webpage",
+      "url": "https://willproj.github.io/two-key/ko/",
+      "name": "Two-Key: 함께 있을 때만 열리는 공유 사진 앨범",
+      "description": "연인과 친구들을 위한 공유 사진 앨범. 같은 곳에 다시 모일 때까지 봉인돼 있어요. 지금 찍고, 함께 모여서 보세요. 종단간 암호화로 프라이빗하게. iPhone에 곧 출시돼요.",
+      "inLanguage": "ko",
+      "isPartOf": {
+        "@id": "https://willproj.github.io/two-key/#website"
+      },
+      "about": {
+        "@id": "https://willproj.github.io/two-key/#app"
+      },
+      "primaryImageOfPage": "https://willproj.github.io/two-key/img/og.png"
+    },
     {
       "@type": "MobileApplication",
+      "@id": "https://willproj.github.io/two-key/#app",
       "name": "Two-Key",
-      "operatingSystem": "iOS 17 or later",
-      "applicationCategory": "PhotographyApplication",
+      "operatingSystem": "iOS 17.0 or later",
+      "applicationCategory": "MultimediaApplication",
       "description": "연인과 친구들을 위한 공유 사진 앨범. 같은 곳에 다시 모일 때까지 봉인돼 있어요. 지금 찍고, 함께 모여서 보세요. 종단간 암호화로 프라이빗하게. iPhone에 곧 출시돼요.",
-      "url": "https://willproj.github.io/two-key/ko/",
+      "url": "https://willproj.github.io/two-key/",
       "image": "https://willproj.github.io/two-key/img/icon-512.png",
-      "inLanguage": "ko",
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP" }
+      "publisher": {
+        "@id": "https://willproj.github.io/two-key/#organization"
+      },
+      "isAccessibleForFree": true,
+      "featureList": [
+        "디카 카메라",
+        "필름 모드",
+        "봉인된 메모",
+        "우리만의 규칙"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "GBP"
+      }
     },
     {
       "@type": "FAQPage",
       "inLanguage": "ko",
       "mainEntity": [
-        { "@type": "Question", "name": "Two-Key 앨범은 어떻게 열리나요?", "acceptedAnswer": { "@type": "Answer", "text": "멤버 각자의 iPhone이 앨범 열쇠의 조각을 하나씩 가지고 있어요. 충분한 인원이 앱을 열고 같은 곳에 모이면 조각이 합쳐져 모두의 iPhone에서 앨범이 열려요. 흩어지면 다시 잠겨요." } },
-        { "@type": "Question", "name": "Two-Key를 포함해 누군가 내 사진을 볼 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "아니요. 사진은 찍는 순간 iPhone에서 암호화되고, 다른 멤버의 iPhone으로만 직접 전송돼요. Two-Key에는 서버가 없고 사진을 절대 볼 수 없어요." } },
-        { "@type": "Question", "name": "무료인가요?", "acceptedAnswer": { "@type": "Answer", "text": "네. Two-Key는 무료로 다운로드하고 사용할 수 있어요." } },
-        { "@type": "Question", "name": "Android에서도 쓸 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "아직은 아니에요. Two-Key는 iPhone에 먼저 출시되고, Android 버전도 준비 중이에요." } },
-        { "@type": "Question", "name": "누구를 위한 앱인가요?", "acceptedAnswer": { "@type": "Answer", "text": "만 18세 이상의 연인과 친구들을 위한 앱이에요." } }
+        {
+          "@type": "Question",
+          "name": "Two-Key 앨범은 어떻게 열리나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "멤버 각자의 iPhone이 앨범 열쇠의 조각을 하나씩 가지고 있어요. 충분한 인원이 앱을 열고 같은 곳에 모이면 조각이 합쳐져 모두의 iPhone에서 앨범이 열려요. 흩어지면 다시 잠겨요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Two-Key를 포함해 누군가 내 사진을 볼 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 사진은 찍는 순간 iPhone에서 암호화되고, 다른 멤버의 iPhone으로만 직접 전송돼요. Two-Key에는 서버가 없고 사진을 절대 볼 수 없어요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "무료인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. Two-Key는 무료로 다운로드하고 사용할 수 있어요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Android에서도 쓸 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아직은 아니에요. Two-Key는 iPhone에 먼저 출시되고, Android 버전도 준비 중이에요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "누구를 위한 앱인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "만 18세 이상의 연인과 친구들을 위한 앱이에요."
+          }
+        }
       ]
     }
   ]
@@ -65,10 +165,10 @@
 <body>
 <header class="site-header">
   <div class="wrap">
-    <a class="wordmark" href="../" aria-label="Two-Key"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="7.5" cy="12" r="3.5"/><path d="M11 12h10M17 12v3M20 12v2"/></svg>Two-Key</a>
+    <a class="wordmark" href="../ko/" aria-label="Two-Key"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="7.5" cy="12" r="3.5"/><path d="M11 12h10M17 12v3M20 12v2"/></svg>Two-Key</a>
     <nav aria-label="Main">
-      <a href="../#how-it-works">사용 방법</a>
-      <a class="optional" href="../#privacy">개인정보 보호</a>
+      <a href="#how-it-works">사용 방법</a>
+      <a class="optional" href="#privacy">개인정보 보호</a>
       <a href="../support.html">도움말</a>
     </nav>
   </div>

@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Two-Key：みんなが集まったときだけ開ける共有フォトアルバム</title>
 <meta name="description" content="恋人や友だちと共有するフォトアルバム。同じ場所にそろうまで封印されたまま。今撮って、集まったときに一緒に見る。エンドツーエンド暗号化でプライベート。まもなくiPhoneで登場。">
+<meta name="robots" content="max-image-preview:large">
 <link rel="canonical" href="https://willproj.github.io/two-key/ja/">
 <link rel="alternate" hreflang="en" href="https://willproj.github.io/two-key/">
 <link rel="alternate" hreflang="es" href="https://willproj.github.io/two-key/es/">
@@ -29,33 +30,132 @@
 <meta property="og:image" content="https://willproj.github.io/two-key/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Two-Key: the photo album you can only open together">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../style.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
-    { "@type": "WebSite", "name": "Two-Key", "url": "https://willproj.github.io/two-key/", "inLanguage": "ja" },
+    {
+      "@type": "Organization",
+      "@id": "https://willproj.github.io/two-key/#organization",
+      "name": "Two-Key",
+      "url": "https://willproj.github.io/two-key/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://willproj.github.io/two-key/img/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/willproj/two-key"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://willproj.github.io/two-key/#website",
+      "name": "Two-Key",
+      "url": "https://willproj.github.io/two-key/",
+      "publisher": {
+        "@id": "https://willproj.github.io/two-key/#organization"
+      },
+      "inLanguage": [
+        "en",
+        "es",
+        "fr",
+        "de",
+        "it",
+        "pt-BR",
+        "ja",
+        "ko",
+        "zh-Hant"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://willproj.github.io/two-key/ja/#webpage",
+      "url": "https://willproj.github.io/two-key/ja/",
+      "name": "Two-Key：みんなが集まったときだけ開ける共有フォトアルバム",
+      "description": "恋人や友だちと共有するフォトアルバム。同じ場所にそろうまで封印されたまま。今撮って、集まったときに一緒に見る。エンドツーエンド暗号化でプライベート。まもなくiPhoneで登場。",
+      "inLanguage": "ja",
+      "isPartOf": {
+        "@id": "https://willproj.github.io/two-key/#website"
+      },
+      "about": {
+        "@id": "https://willproj.github.io/two-key/#app"
+      },
+      "primaryImageOfPage": "https://willproj.github.io/two-key/img/og.png"
+    },
     {
       "@type": "MobileApplication",
+      "@id": "https://willproj.github.io/two-key/#app",
       "name": "Two-Key",
-      "operatingSystem": "iOS 17 or later",
-      "applicationCategory": "PhotographyApplication",
+      "operatingSystem": "iOS 17.0 or later",
+      "applicationCategory": "MultimediaApplication",
       "description": "恋人や友だちと共有するフォトアルバム。同じ場所にそろうまで封印されたまま。今撮って、集まったときに一緒に見る。エンドツーエンド暗号化でプライベート。まもなくiPhoneで登場。",
-      "url": "https://willproj.github.io/two-key/ja/",
+      "url": "https://willproj.github.io/two-key/",
       "image": "https://willproj.github.io/two-key/img/icon-512.png",
-      "inLanguage": "ja",
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP" }
+      "publisher": {
+        "@id": "https://willproj.github.io/two-key/#organization"
+      },
+      "isAccessibleForFree": true,
+      "featureList": [
+        "デジカメ風カメラ",
+        "フィルムモード",
+        "封印メモ",
+        "ルールは自由に"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "GBP"
+      }
     },
     {
       "@type": "FAQPage",
       "inLanguage": "ja",
       "mainEntity": [
-        { "@type": "Question", "name": "Two-Keyのアルバムはどうやって開くの？", "acceptedAnswer": { "@type": "Answer", "text": "メンバーそれぞれのiPhoneが、アルバムの鍵のかけらを持っています。必要な人数がアプリを開いて同じ場所に集まると、かけらがひとつになり、全員のiPhoneでアルバムが開きます。離れると、またロックされます。" } },
-        { "@type": "Question", "name": "Two-Keyを含め、誰かに写真を見られることは？", "acceptedAnswer": { "@type": "Answer", "text": "ありません。写真は撮った瞬間にiPhone上で暗号化され、ほかのメンバーのiPhoneにだけ直接届きます。Two-Keyにはサーバーがなく、写真を見ることはありません。" } },
-        { "@type": "Question", "name": "無料ですか？", "acceptedAnswer": { "@type": "Answer", "text": "はい。Two-Keyは無料でダウンロードして使えます。" } },
-        { "@type": "Question", "name": "Androidでも使えますか？", "acceptedAnswer": { "@type": "Answer", "text": "まだです。まずiPhone版を公開し、Android版も準備中です。" } },
-        { "@type": "Question", "name": "誰向けのアプリ？", "acceptedAnswer": { "@type": "Answer", "text": "18歳以上の恋人や友だちグループ向けです。" } }
+        {
+          "@type": "Question",
+          "name": "Two-Keyのアルバムはどうやって開くの？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "メンバーそれぞれのiPhoneが、アルバムの鍵のかけらを持っています。必要な人数がアプリを開いて同じ場所に集まると、かけらがひとつになり、全員のiPhoneでアルバムが開きます。離れると、またロックされます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Two-Keyを含め、誰かに写真を見られることは？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ありません。写真は撮った瞬間にiPhone上で暗号化され、ほかのメンバーのiPhoneにだけ直接届きます。Two-Keyにはサーバーがなく、写真を見ることはありません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "無料ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。Two-Keyは無料でダウンロードして使えます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Androidでも使えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "まだです。まずiPhone版を公開し、Android版も準備中です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "誰向けのアプリ？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "18歳以上の恋人や友だちグループ向けです。"
+          }
+        }
       ]
     }
   ]
@@ -65,10 +165,10 @@
 <body>
 <header class="site-header">
   <div class="wrap">
-    <a class="wordmark" href="../" aria-label="Two-Key"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="7.5" cy="12" r="3.5"/><path d="M11 12h10M17 12v3M20 12v2"/></svg>Two-Key</a>
+    <a class="wordmark" href="../ja/" aria-label="Two-Key"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="7.5" cy="12" r="3.5"/><path d="M11 12h10M17 12v3M20 12v2"/></svg>Two-Key</a>
     <nav aria-label="Main">
-      <a href="../#how-it-works">使い方</a>
-      <a class="optional" href="../#privacy">プライバシー</a>
+      <a href="#how-it-works">使い方</a>
+      <a class="optional" href="#privacy">プライバシー</a>
       <a href="../support.html">ヘルプ</a>
     </nav>
   </div>
@@ -146,6 +246,25 @@
           <h3>ルールは自由に</h3>
           <p>ふたりでも、最大8人のグループでも。全員そろったら開く、または5人中3人で開く、など選べます。</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="made-for">
+    <div class="wrap">
+      <p class="eyebrow">こんなときに</p>
+      <h2>旅行、夜遊び、そしていつか集まるその日に。</h2>
+      <div class="grid-2">
+        <a class="card" href="../ja/shared-trip-album/">
+          <h3>友だちとの旅行</h3>
+          <p>みんなで撮って、帰ってきて集まるまで誰も見られない。</p>
+          <span class="more">旅行の共有アルバム →</span>
+        </a>
+        <a class="card" href="../ja/disposable-camera-app/">
+          <h3>夜遊び</h3>
+          <p>使い捨てカメラのわくわくを、現像待ちもフィルム代もなしで。</p>
+          <span class="more">使い捨てカメラアプリ →</span>
+        </a>
       </div>
     </div>
   </section>

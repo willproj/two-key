@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Two-Key: the shared photo album you can only open together</title>
-<meta name="description" content="A shared photo album for couples and friend groups that stays sealed until you're back in the same place. Take photos now, see them together. Private, end-to-end encrypted, coming soon to iPhone.">
+<meta name="description" content="A shared photo album for couples and friend groups that stays sealed until you're back together. Private, end-to-end encrypted, coming soon to iPhone.">
+<meta name="robots" content="max-image-preview:large">
 <link rel="canonical" href="https://willproj.github.io/two-key/">
 <link rel="alternate" hreflang="en" href="https://willproj.github.io/two-key/">
 <link rel="alternate" hreflang="es" href="https://willproj.github.io/two-key/es/">
@@ -29,33 +30,132 @@
 <meta property="og:image" content="https://willproj.github.io/two-key/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Two-Key: the photo album you can only open together">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
-    { "@type": "WebSite", "name": "Two-Key", "url": "https://willproj.github.io/two-key/", "inLanguage": "en" },
+    {
+      "@type": "Organization",
+      "@id": "https://willproj.github.io/two-key/#organization",
+      "name": "Two-Key",
+      "url": "https://willproj.github.io/two-key/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://willproj.github.io/two-key/img/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/willproj/two-key"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://willproj.github.io/two-key/#website",
+      "name": "Two-Key",
+      "url": "https://willproj.github.io/two-key/",
+      "publisher": {
+        "@id": "https://willproj.github.io/two-key/#organization"
+      },
+      "inLanguage": [
+        "en",
+        "es",
+        "fr",
+        "de",
+        "it",
+        "pt-BR",
+        "ja",
+        "ko",
+        "zh-Hant"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://willproj.github.io/two-key/#webpage",
+      "url": "https://willproj.github.io/two-key/",
+      "name": "Two-Key: the shared photo album you can only open together",
+      "description": "A shared photo album for couples and friend groups that stays sealed until you're back together. Private, end-to-end encrypted, coming soon to iPhone.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://willproj.github.io/two-key/#website"
+      },
+      "about": {
+        "@id": "https://willproj.github.io/two-key/#app"
+      },
+      "primaryImageOfPage": "https://willproj.github.io/two-key/img/og.png"
+    },
     {
       "@type": "MobileApplication",
+      "@id": "https://willproj.github.io/two-key/#app",
       "name": "Two-Key",
-      "operatingSystem": "iOS 17 or later",
-      "applicationCategory": "PhotographyApplication",
-      "description": "A shared photo album for couples and friend groups that stays sealed until you're back in the same place. Take photos now, see them together. Private, end-to-end encrypted, coming soon to iPhone.",
+      "operatingSystem": "iOS 17.0 or later",
+      "applicationCategory": "MultimediaApplication",
+      "description": "A shared photo album for couples and friend groups that stays sealed until you're back together. Private, end-to-end encrypted, coming soon to iPhone.",
       "url": "https://willproj.github.io/two-key/",
       "image": "https://willproj.github.io/two-key/img/icon-512.png",
-      "inLanguage": "en",
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP" }
+      "publisher": {
+        "@id": "https://willproj.github.io/two-key/#organization"
+      },
+      "isAccessibleForFree": true,
+      "featureList": [
+        "A digicam camera",
+        "Film roll mode",
+        "Sealed notes",
+        "Your rule"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "GBP"
+      }
     },
     {
       "@type": "FAQPage",
       "inLanguage": "en",
       "mainEntity": [
-        { "@type": "Question", "name": "How does a Two-Key album open?", "acceptedAnswer": { "@type": "Answer", "text": "Every member's phone holds a piece of the album's key. When enough of you are in the same place with the app open, the pieces combine and the album opens on everyone's phone. When you go your separate ways, it locks again." } },
-        { "@type": "Question", "name": "Can anyone see my photos, including Two-Key?", "acceptedAnswer": { "@type": "Answer", "text": "No. Photos are encrypted on your phone the moment you take them and only ever go directly to the other members' phones. Two-Key has no servers and never sees them." } },
-        { "@type": "Question", "name": "Is it free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Two-Key is free to download and use." } },
-        { "@type": "Question", "name": "Is it on Android?", "acceptedAnswer": { "@type": "Answer", "text": "Not yet. Two-Key is coming to iPhone first, and Android is on the way." } },
-        { "@type": "Question", "name": "Who is it for?", "acceptedAnswer": { "@type": "Answer", "text": "Couples and friend groups aged 18 and over." } }
+        {
+          "@type": "Question",
+          "name": "How does a Two-Key album open?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every member's phone holds a piece of the album's key. When enough of you are in the same place with the app open, the pieces combine and the album opens on everyone's phone. When you go your separate ways, it locks again."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can anyone see my photos, including Two-Key?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Photos are encrypted on your phone the moment you take them and only ever go directly to the other members' phones. Two-Key has no servers and never sees them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Two-Key is free to download and use."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it on Android?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not yet. Two-Key is coming to iPhone first, and Android is on the way."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who is it for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Couples and friend groups aged 18 and over."
+          }
+        }
       ]
     }
   ]
@@ -150,10 +250,10 @@
     </div>
   </section>
 
-  <section>
+  <section id="made-for">
     <div class="wrap">
       <p class="eyebrow">Made for</p>
-      <h2>Trips, distance and the reunion you keep planning.</h2>
+      <h2>Trips, couples, nights out and the reunion you keep planning.</h2>
       <div class="grid-3">
         <a class="card" href="shared-trip-album/">
           <h3>Friends' trips</h3>
@@ -184,6 +284,26 @@
           <h3>The digicam look</h3>
           <p>Warm, grainy early-2000s photos straight from the camera, with the orange date if you want it.</p>
           <span class="more">A digicam camera app →</span>
+        </a>
+        <a class="card" href="private-shared-photo-album/">
+          <h3>Private albums</h3>
+          <p>No accounts and no cloud copy. Photos go straight from phone to phone when you meet.</p>
+          <span class="more">A private shared album →</span>
+        </a>
+        <a class="card" href="photo-time-capsule-app/">
+          <h3>Time capsules</h3>
+          <p>Seal photos and notes for the next reunion. It opens when you're together, not on a date.</p>
+          <span class="more">A photo time capsule →</span>
+        </a>
+        <a class="card" href="couples-photo-app/">
+          <h3>Couples</h3>
+          <p>An album for two, filled while you're apart and opened together, with notes that open with it.</p>
+          <span class="more">For couples →</span>
+        </a>
+        <a class="card" href="icloud-shared-album-alternative/">
+          <h3>Shared album alternatives</h3>
+          <p>How Two-Key differs from iCloud and Google Photos shared albums, and when each one fits.</p>
+          <span class="more">Compare shared albums →</span>
         </a>
       </div>
     </div>

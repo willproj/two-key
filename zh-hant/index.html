@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Two-Key：只有在一起時才能打開的共用相簿</title>
 <meta name="description" content="給情侶和朋友的共用相簿，在你們再次相聚前都會保持封存。現在拍，一起看。端對端加密，私密安全，即將登陸 iPhone。">
+<meta name="robots" content="max-image-preview:large">
 <link rel="canonical" href="https://willproj.github.io/two-key/zh-hant/">
 <link rel="alternate" hreflang="en" href="https://willproj.github.io/two-key/">
 <link rel="alternate" hreflang="es" href="https://willproj.github.io/two-key/es/">
@@ -29,33 +30,132 @@
 <meta property="og:image" content="https://willproj.github.io/two-key/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Two-Key: the photo album you can only open together">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../style.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
-    { "@type": "WebSite", "name": "Two-Key", "url": "https://willproj.github.io/two-key/", "inLanguage": "zh-Hant" },
+    {
+      "@type": "Organization",
+      "@id": "https://willproj.github.io/two-key/#organization",
+      "name": "Two-Key",
+      "url": "https://willproj.github.io/two-key/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://willproj.github.io/two-key/img/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/willproj/two-key"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://willproj.github.io/two-key/#website",
+      "name": "Two-Key",
+      "url": "https://willproj.github.io/two-key/",
+      "publisher": {
+        "@id": "https://willproj.github.io/two-key/#organization"
+      },
+      "inLanguage": [
+        "en",
+        "es",
+        "fr",
+        "de",
+        "it",
+        "pt-BR",
+        "ja",
+        "ko",
+        "zh-Hant"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://willproj.github.io/two-key/zh-hant/#webpage",
+      "url": "https://willproj.github.io/two-key/zh-hant/",
+      "name": "Two-Key：只有在一起時才能打開的共用相簿",
+      "description": "給情侶和朋友的共用相簿，在你們再次相聚前都會保持封存。現在拍，一起看。端對端加密，私密安全，即將登陸 iPhone。",
+      "inLanguage": "zh-Hant",
+      "isPartOf": {
+        "@id": "https://willproj.github.io/two-key/#website"
+      },
+      "about": {
+        "@id": "https://willproj.github.io/two-key/#app"
+      },
+      "primaryImageOfPage": "https://willproj.github.io/two-key/img/og.png"
+    },
     {
       "@type": "MobileApplication",
+      "@id": "https://willproj.github.io/two-key/#app",
       "name": "Two-Key",
-      "operatingSystem": "iOS 17 or later",
-      "applicationCategory": "PhotographyApplication",
+      "operatingSystem": "iOS 17.0 or later",
+      "applicationCategory": "MultimediaApplication",
       "description": "給情侶和朋友的共用相簿，在你們再次相聚前都會保持封存。現在拍，一起看。端對端加密，私密安全，即將登陸 iPhone。",
-      "url": "https://willproj.github.io/two-key/zh-hant/",
+      "url": "https://willproj.github.io/two-key/",
       "image": "https://willproj.github.io/two-key/img/icon-512.png",
-      "inLanguage": "zh-Hant",
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP" }
+      "publisher": {
+        "@id": "https://willproj.github.io/two-key/#organization"
+      },
+      "isAccessibleForFree": true,
+      "featureList": [
+        "數位相機風格相機",
+        "底片模式",
+        "封存便條",
+        "你們的規則"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "GBP"
+      }
     },
     {
       "@type": "FAQPage",
       "inLanguage": "zh-Hant",
       "mainEntity": [
-        { "@type": "Question", "name": "Two-Key 相簿怎麼打開？", "acceptedAnswer": { "@type": "Answer", "text": "每位成員的 iPhone 都持有一塊相簿鑰匙碎片。當足夠多的人打開 App 並在同一個地方時，碎片會合而為一，相簿就會在每個人的 iPhone 上打開。分開後就會再次上鎖。" } },
-        { "@type": "Question", "name": "有人能看到我的照片嗎？包括 Two-Key？", "acceptedAnswer": { "@type": "Answer", "text": "不能。照片在你拍下的那一刻就在 iPhone 上加密，只會直接傳到其他成員的 iPhone。Two-Key 沒有伺服器，永遠看不到你的照片。" } },
-        { "@type": "Question", "name": "免費嗎？", "acceptedAnswer": { "@type": "Answer", "text": "是的。Two-Key 可以免費下載和使用。" } },
-        { "@type": "Question", "name": "有 Android 版嗎？", "acceptedAnswer": { "@type": "Answer", "text": "還沒有。Two-Key 會先在 iPhone 推出，Android 版即將推出。" } },
-        { "@type": "Question", "name": "適合誰使用？", "acceptedAnswer": { "@type": "Answer", "text": "18 歲以上的情侶和朋友。" } }
+        {
+          "@type": "Question",
+          "name": "Two-Key 相簿怎麼打開？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "每位成員的 iPhone 都持有一塊相簿鑰匙碎片。當足夠多的人打開 App 並在同一個地方時，碎片會合而為一，相簿就會在每個人的 iPhone 上打開。分開後就會再次上鎖。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "有人能看到我的照片嗎？包括 Two-Key？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。照片在你拍下的那一刻就在 iPhone 上加密，只會直接傳到其他成員的 iPhone。Two-Key 沒有伺服器，永遠看不到你的照片。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "免費嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "是的。Two-Key 可以免費下載和使用。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "有 Android 版嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "還沒有。Two-Key 會先在 iPhone 推出，Android 版即將推出。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "適合誰使用？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "18 歲以上的情侶和朋友。"
+          }
+        }
       ]
     }
   ]
@@ -65,10 +165,10 @@
 <body>
 <header class="site-header">
   <div class="wrap">
-    <a class="wordmark" href="../" aria-label="Two-Key"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="7.5" cy="12" r="3.5"/><path d="M11 12h10M17 12v3M20 12v2"/></svg>Two-Key</a>
+    <a class="wordmark" href="../zh-hant/" aria-label="Two-Key"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="7.5" cy="12" r="3.5"/><path d="M11 12h10M17 12v3M20 12v2"/></svg>Two-Key</a>
     <nav aria-label="Main">
-      <a href="../#how-it-works">運作方式</a>
-      <a class="optional" href="../#privacy">隱私權</a>
+      <a href="#how-it-works">運作方式</a>
+      <a class="optional" href="#privacy">隱私權</a>
       <a href="../support.html">說明</a>
     </nav>
   </div>

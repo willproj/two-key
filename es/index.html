@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Two-Key: el álbum de fotos compartido que solo se abre juntos</title>
-<meta name="description" content="Un álbum de fotos compartido para parejas y grupos de amigos que sigue sellado hasta que volvéis a estar en el mismo sitio. Haz fotos ahora y miradlas juntos. Privado, cifrado de extremo a extremo y muy pronto en iPhone.">
+<meta name="description" content="Un álbum de fotos compartido para parejas y amigos que sigue sellado hasta que volvéis a estar juntos. Privado, cifrado de extremo a extremo. Muy pronto en iPhone.">
+<meta name="robots" content="max-image-preview:large">
 <link rel="canonical" href="https://willproj.github.io/two-key/es/">
 <link rel="alternate" hreflang="en" href="https://willproj.github.io/two-key/">
 <link rel="alternate" hreflang="es" href="https://willproj.github.io/two-key/es/">
@@ -29,33 +30,132 @@
 <meta property="og:image" content="https://willproj.github.io/two-key/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Two-Key: the photo album you can only open together">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../style.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
-    { "@type": "WebSite", "name": "Two-Key", "url": "https://willproj.github.io/two-key/", "inLanguage": "es" },
+    {
+      "@type": "Organization",
+      "@id": "https://willproj.github.io/two-key/#organization",
+      "name": "Two-Key",
+      "url": "https://willproj.github.io/two-key/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://willproj.github.io/two-key/img/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/willproj/two-key"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://willproj.github.io/two-key/#website",
+      "name": "Two-Key",
+      "url": "https://willproj.github.io/two-key/",
+      "publisher": {
+        "@id": "https://willproj.github.io/two-key/#organization"
+      },
+      "inLanguage": [
+        "en",
+        "es",
+        "fr",
+        "de",
+        "it",
+        "pt-BR",
+        "ja",
+        "ko",
+        "zh-Hant"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://willproj.github.io/two-key/es/#webpage",
+      "url": "https://willproj.github.io/two-key/es/",
+      "name": "Two-Key: el álbum de fotos compartido que solo se abre juntos",
+      "description": "Un álbum de fotos compartido para parejas y amigos que sigue sellado hasta que volvéis a estar juntos. Privado, cifrado de extremo a extremo. Muy pronto en iPhone.",
+      "inLanguage": "es",
+      "isPartOf": {
+        "@id": "https://willproj.github.io/two-key/#website"
+      },
+      "about": {
+        "@id": "https://willproj.github.io/two-key/#app"
+      },
+      "primaryImageOfPage": "https://willproj.github.io/two-key/img/og.png"
+    },
     {
       "@type": "MobileApplication",
+      "@id": "https://willproj.github.io/two-key/#app",
       "name": "Two-Key",
-      "operatingSystem": "iOS 17 or later",
-      "applicationCategory": "PhotographyApplication",
-      "description": "Un álbum de fotos compartido para parejas y grupos de amigos que sigue sellado hasta que volvéis a estar en el mismo sitio. Haz fotos ahora y miradlas juntos. Privado, cifrado de extremo a extremo y muy pronto en iPhone.",
-      "url": "https://willproj.github.io/two-key/es/",
+      "operatingSystem": "iOS 17.0 or later",
+      "applicationCategory": "MultimediaApplication",
+      "description": "Un álbum de fotos compartido para parejas y amigos que sigue sellado hasta que volvéis a estar juntos. Privado, cifrado de extremo a extremo. Muy pronto en iPhone.",
+      "url": "https://willproj.github.io/two-key/",
       "image": "https://willproj.github.io/two-key/img/icon-512.png",
-      "inLanguage": "es",
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP" }
+      "publisher": {
+        "@id": "https://willproj.github.io/two-key/#organization"
+      },
+      "isAccessibleForFree": true,
+      "featureList": [
+        "Una cámara digicam",
+        "Modo carrete",
+        "Notas selladas",
+        "Vuestra regla"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "GBP"
+      }
     },
     {
       "@type": "FAQPage",
       "inLanguage": "es",
       "mainEntity": [
-        { "@type": "Question", "name": "¿Cómo se abre un álbum de Two-Key?", "acceptedAnswer": { "@type": "Answer", "text": "Cada teléfono del grupo tiene una parte de la llave del álbum. Cuando estáis juntos los suficientes con la app abierta, las partes se unen y el álbum se abre en todos los teléfonos. Cuando os separáis, se vuelve a cerrar." } },
-        { "@type": "Question", "name": "¿Alguien puede ver mis fotos, incluido Two-Key?", "acceptedAnswer": { "@type": "Answer", "text": "No. Las fotos se cifran en tu teléfono en cuanto las haces y solo van directamente a los teléfonos de los demás miembros. Two-Key no tiene servidores y nunca las ve." } },
-        { "@type": "Question", "name": "¿Es gratis?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Two-Key es gratis para descargar y usar." } },
-        { "@type": "Question", "name": "¿Está en Android?", "acceptedAnswer": { "@type": "Answer", "text": "Todavía no. Two-Key llega primero a iPhone, y Android está en camino." } },
-        { "@type": "Question", "name": "¿Para quién es?", "acceptedAnswer": { "@type": "Answer", "text": "Parejas y grupos de amigos mayores de 18 años." } }
+        {
+          "@type": "Question",
+          "name": "¿Cómo se abre un álbum de Two-Key?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cada teléfono del grupo tiene una parte de la llave del álbum. Cuando estáis juntos los suficientes con la app abierta, las partes se unen y el álbum se abre en todos los teléfonos. Cuando os separáis, se vuelve a cerrar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Alguien puede ver mis fotos, incluido Two-Key?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Las fotos se cifran en tu teléfono en cuanto las haces y solo van directamente a los teléfonos de los demás miembros. Two-Key no tiene servidores y nunca las ve."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Es gratis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Two-Key es gratis para descargar y usar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Está en Android?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Todavía no. Two-Key llega primero a iPhone, y Android está en camino."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Para quién es?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Parejas y grupos de amigos mayores de 18 años."
+          }
+        }
       ]
     }
   ]
@@ -65,10 +165,10 @@
 <body>
 <header class="site-header">
   <div class="wrap">
-    <a class="wordmark" href="../" aria-label="Two-Key"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="7.5" cy="12" r="3.5"/><path d="M11 12h10M17 12v3M20 12v2"/></svg>Two-Key</a>
+    <a class="wordmark" href="../es/" aria-label="Two-Key"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="7.5" cy="12" r="3.5"/><path d="M11 12h10M17 12v3M20 12v2"/></svg>Two-Key</a>
     <nav aria-label="Main">
-      <a href="../#how-it-works">Cómo funciona</a>
-      <a class="optional" href="../#privacy">Privacidad</a>
+      <a href="#how-it-works">Cómo funciona</a>
+      <a class="optional" href="#privacy">Privacidad</a>
       <a href="../support.html">Ayuda</a>
     </nav>
   </div>
@@ -146,6 +246,25 @@
           <h3>Vuestra regla</h3>
           <p>Dos personas o un grupo de hasta 8. Que se abra cuando estéis todos, o cuando estén 3 de 5.</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="made-for">
+    <div class="wrap">
+      <p class="eyebrow">Pensado para</p>
+      <h2>Viajes, noches de fiesta y el reencuentro que siempre estáis planeando.</h2>
+      <div class="grid-2">
+        <a class="card" href="../es/album-compartido-de-viaje/">
+          <h3>Viajes con amigos</h3>
+          <p>Todos hacéis fotos y nadie las ve hasta que estáis de vuelta y juntos.</p>
+          <span class="more">Álbumes de viaje compartidos →</span>
+        </a>
+        <a class="card" href="../es/app-camara-desechable/">
+          <h3>Noches de fiesta</h3>
+          <p>La sensación de la cámara desechable, sin esperar al revelado ni pagar carretes.</p>
+          <span class="more">Una app de cámara desechable →</span>
+        </a>
       </div>
     </div>
   </section>
