@@ -1,7 +1,7 @@
 # Two-Key website
 
-The website for the Two-Key iPhone app, served with GitHub Pages:
-https://willproj.github.io/two-key/
+The website for the Two-Key iPhone app, served with GitHub Pages at its own domain:
+https://usetwokey.com/
 
 - `index.html` and `es/`, `fr/`, `de/`, `it/`, `pt-br/`, `ja/`, `ko/`, `zh-hant/`: the home page in each language
 - `shared-trip-album/`, `long-distance-photo-app/`, `disposable-camera-app/`, `hen-and-stag-do-photos/`, `festival-photo-album/`, `digicam-camera-app/`, `private-shared-photo-album/`, `photo-time-capsule-app/`, `couples-photo-app/`, `icloud-shared-album-alternative/`: pages for specific searches

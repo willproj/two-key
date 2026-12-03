@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://willproj.github.io/two-key/sitemap.xml
+Sitemap: https://usetwokey.com/sitemap.xml
