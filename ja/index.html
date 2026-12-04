@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Two-Key：みんなが集まったときだけ開ける共有フォトアルバム</title>
 <meta name="description" content="恋人や友だちと共有するフォトアルバム。同じ場所にそろうまで封印されたまま。今撮って、集まったときに一緒に見る。エンドツーエンド暗号化でプライベート。まもなくiPhoneで登場。">
 <meta name="robots" content="max-image-preview:large">
@@ -32,7 +32,9 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Two-Key: the photo album you can only open together">
 <meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.classList.add("js")</script>
 <link rel="stylesheet" href="../style.css">
+<script src="../site.js" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -163,9 +165,10 @@
 </script>
 </head>
 <body>
+<a class="skip" href="#main">本文へ移動</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="wordmark" href="../ja/" aria-label="Two-Key"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="7.5" cy="12" r="3.5"/><path d="M11 12h10M17 12v3M20 12v2"/></svg>Two-Key</a>
+    <a class="wordmark" href="../ja/"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="23" fill="#2F5D46"/><path fill="#F5F1EA" d="M48.5 18.05A22 22 0 0 0 40.8 60L36 82H48.5Z"/><path fill="#F5F1EA" d="M51.5 18.05A22 22 0 0 1 59.2 60L64 82H51.5Z"/></svg>Two-Key</a>
     <nav aria-label="Main">
       <a href="#how-it-works">使い方</a>
       <a class="optional" href="#privacy">プライバシー</a>
@@ -174,120 +177,158 @@
   </div>
 </header>
 
-<main>
+<main id="main">
   <section class="hero">
     <div class="wrap">
       <div>
-        <p class="eyebrow">恋人や友だちグループに</p>
-        <h1>一緒にいるときだけ開けるフォトアルバム。</h1>
+        <h1>一緒にいる<wbr>ときだけ<wbr>開ける<wbr>フォトアルバム。</h1>
         <p class="lede">今撮って、また同じ場所に集まったときに見る。Two-Keyは必要な人数がそろうまで写真を封印し、そろった瞬間に全員のiPhoneで同時に開きます。</p>
-        <div class="cta">
-          <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>まもなくiPhoneで登場</span>
+        <div class="pills">
+          <span class="pill soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>まもなくiPhoneで登場</span>
           <span class="pill founding"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="7.5" cy="12" r="3.5"/><path d="M11 12h10M17 12v3M20 12v2"/></svg>最初の10,000ダウンロードは永久無料</span>
-          <a class="button secondary" href="#how-it-works">使い方を見る</a>
+        </div>
+        <div class="cta">
+          <a class="button quiet" href="#how-it-works">使い方を見る</a>
         </div>
       </div>
-      <div class="phone" role="img" aria-label="リスボンという名前の封印されたアルバムを表示したTwo-Keyアプリ。23枚の写真が待っていて、4人中3人がそろうと開きます">
-        <div class="title">リスボン</div>
-        <div class="sub">Sam、Joほか1人と</div>
-        <div class="rule"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>4人中3人がそろうと開きます</div>
-        <div class="count"><b>23</b><span>枚が待っています</span></div>
-        <div class="tiles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        <div class="open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="9" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="10" r="2.5"/><path d="M15.5 14.5A4.5 4.5 0 0 1 21 19"/></svg>一緒に開く</div>
+      <div>
+        <div class="album" data-demo data-need="3" data-state="sealed" style="--progress:0.33"
+             data-here="{n}/{m}人がここに" data-waiting="メンバーを待っています" data-opened="一緒に開きました">
+          <div class="album-head">
+            <div>
+              <div class="album-title">リスボン</div>
+              <div class="album-rule">4人中3人がそろうと開きます</div>
+            </div>
+            <svg class="keyhole" viewBox="0 0 100 100" aria-hidden="true"><path class="half left" fill="currentColor" d="M48.5 18.05A22 22 0 0 0 40.8 60L36 82H48.5Z"/><path class="half right" fill="currentColor" d="M51.5 18.05A22 22 0 0 1 59.2 60L64 82H51.5Z"/></svg>
+          </div>
+          <div class="prints" aria-hidden="true"><div class="print" style="--i:0"><picture><source type="image/avif" srcset="../img/p/00-360.avif 360w, ../img/p/00-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/00-360.jpg" srcset="../img/p/00-360.jpg 360w, ../img/p/00-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:1"><picture><source type="image/avif" srcset="../img/p/03-360.avif 360w, ../img/p/03-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/03-360.jpg" srcset="../img/p/03-360.jpg 360w, ../img/p/03-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:2"><picture><source type="image/avif" srcset="../img/p/02-360.avif 360w, ../img/p/02-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/02-360.jpg" srcset="../img/p/02-360.jpg 360w, ../img/p/02-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:3"><picture><source type="image/avif" srcset="../img/p/05-360.avif 360w, ../img/p/05-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/05-360.jpg" srcset="../img/p/05-360.jpg 360w, ../img/p/05-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:4"><picture><source type="image/avif" srcset="../img/p/06-360.avif 360w, ../img/p/06-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/06-360.jpg" srcset="../img/p/06-360.jpg 360w, ../img/p/06-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:5"><picture><source type="image/avif" srcset="../img/p/08-360.avif 360w, ../img/p/08-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/08-360.jpg" srcset="../img/p/08-360.jpg 360w, ../img/p/08-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:6"><picture><source type="image/avif" srcset="../img/p/09-360.avif 360w, ../img/p/09-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/09-360.jpg" srcset="../img/p/09-360.jpg 360w, ../img/p/09-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:7"><picture><source type="image/avif" srcset="../img/p/11-360.avif 360w, ../img/p/11-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/11-360.jpg" srcset="../img/p/11-360.jpg 360w, ../img/p/11-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:8"><picture><source type="image/avif" srcset="../img/p/15-360.avif 360w, ../img/p/15-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/15-360.jpg" srcset="../img/p/15-360.jpg 360w, ../img/p/15-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div></div>
+          <p class="album-stats"><span>前回から9件の新着</span><span>離れて41日</span></p>
+          <ul class="friends" aria-label="Sam、Joほか1人と">
+          <li><span class="friend" data-friend="you" aria-pressed="true"><span class="face" aria-hidden="true">あ</span>あなた<span class="tick">ここにいます</span></span></li>
+          <li><button type="button" class="friend" data-friend="sam" aria-pressed="false"><span class="face" aria-hidden="true">S</span>Sam<span class="tick" aria-hidden="true">ここにいます</span></button></li>
+          <li><button type="button" class="friend" data-friend="jo" aria-pressed="false"><span class="face" aria-hidden="true">J</span>Jo<span class="tick" aria-hidden="true">ここにいます</span></button></li>
+          <li><button type="button" class="friend" data-friend="alex" aria-pressed="false"><span class="face" aria-hidden="true">A</span>Alex<span class="tick" aria-hidden="true">ここにいます</span></button></li>
+          </ul>
+          <div class="open-row needs-js">
+            <p class="album-status" role="status" data-status>1/3人がここに</p>
+            <button type="button" class="button" data-open disabled>一緒に開く</button>
+          </div>
+        </div>
+        <p class="try-hint needs-js">試してみよう：友だちをタップして呼び寄せてください。</p>
       </div>
     </div>
   </section>
 
-  <section id="how-it-works">
+  <section class="section" id="how-it-works" aria-labelledby="how-h">
     <div class="wrap">
-      <p class="eyebrow">使い方</p>
-      <h2>離れて撮って、集まって開く。</h2>
-      <div class="grid-3">
-        <div class="card">
-          <div class="step-number">1</div>
+      <div class="section-head"><h2 id="how-h">離れて撮って、<wbr>集まって開く。</h2></div>
+      <ol class="steps">
+        <li>
           <h3>作るのは対面で</h3>
           <p>アルバムを作る人がコードを表示し、その場にいる全員がスキャンします。その場にいた人しかメンバーになれません。</p>
-        </div>
-        <div class="card">
-          <div class="step-number">2</div>
+        </li>
+        <li>
           <h3>写真はいつでも追加</h3>
           <p>アプリのカメラで撮るか、ライブラリから追加しましょう。すぐに封印されます。あなた自身ものぞけません。</p>
-        </div>
-        <div class="card">
-          <div class="step-number">3</div>
+        </li>
+        <li>
           <h3>集まって開こう</h3>
           <p>必要な人数がそろうと、全員のiPhoneでアルバムが開き、新着が表示されます。離れるとまたロックされます。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="rule-h">
+    <div class="wrap rule">
+      <div class="section-head">
+        <h2 id="rule-h">ルールは自由に</h2>
+        <p>ふたりでも、最大8人のグループでも。全員そろったら開く、または5人中3人で開く、など選べます。</p>
+      </div>
+      <div class="rule-panel" data-rule data-both="ふたりがそろうと開きます" data-all="{n}人全員がそろうと開きます"
+           data-any="{m}人中{n}人がそろうと開きます" data-people="{n}人">
+        <div class="people" aria-hidden="true"><span class="person needed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span><span class="person needed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span><span class="person needed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span><span class="person"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span><span class="person"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span></div>
+        <p class="rule-sentence" aria-live="polite">5人中3人がそろうと開きます</p>
+        <div class="needs-js">
+          <fieldset class="segmented">
+            <legend class="visually-hidden">何人そろえば開くかを選んでください。</legend>
+            <label><input type="radio" name="rule-mode" value="all">全員そろったら</label>
+            <label><input type="radio" name="rule-mode" value="most" checked>過半数がそろったら</label>
+          </fieldset>
+          <div class="size-row">
+            <label for="rule-size">グループの人数</label>
+            <input type="range" id="rule-size" min="2" max="8" value="5" step="1" aria-valuetext="5人">
+            <output for="rule-size">5人</output>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section>
-    <div class="wrap">
-      <p class="eyebrow">アプリの中身</p>
-      <h2>フィルムのような、ちょっとした工夫。</h2>
-      <div class="grid-2">
-        <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-2.5h6L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <h3>デジカメ風カメラ</h3>
-          <p>2000年代初めのような温かみと粒子感。iPhoneの最大解像度で、すべてのレンズで撮れます。光るオレンジの日付も入れられます。</p>
+  <section class="section" aria-labelledby="inside-h">
+    <div class="wrap inside">
+      <div>
+        <div class="section-head"><h2 id="inside-h">フィルムのような、<wbr>ちょっとした工夫。</h2></div>
+        <dl class="features">
+        <div class="feature">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-2.5h6L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
+          <dt>デジカメ風カメラ</dt>
+          <dd>2000年代初めのような温かみと粒子感。iPhoneの最大解像度で、すべてのレンズで撮れます。光るオレンジの日付も入れられます。</dd>
         </div>
-        <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 4v16M16 4v16M4 9h4M4 15h4M16 9h4M16 15h4"/></svg></div>
-          <h3>フィルムモード</h3>
-          <p>使い捨てカメラのように、旅行用に12枚・24枚・36枚から選べます。また集まったときに現像されます。</p>
+        <div class="feature">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 4v16M16 4v16M4 9h4M4 15h4M16 9h4M16 15h4"/></svg></div>
+          <dt>フィルムモード</dt>
+          <dd>使い捨てカメラのように、旅行用に12枚・24枚・36枚から選べます。また集まったときに現像されます。</dd>
         </div>
-        <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="6" width="17" height="12" rx="2"/><path d="m4 7 8 6 8-6"/></svg></div>
-          <h3>封印メモ</h3>
-          <p>再会のときのために、ひとこと書いておけます。写真と一緒に、署名と日付つきで開きます。</p>
+        <div class="feature">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="6" width="17" height="12" rx="2"/><path d="m4 7 8 6 8-6"/></svg></div>
+          <dt>封印メモ</dt>
+          <dd>再会のときのために、ひとこと書いておけます。写真と一緒に、署名と日付つきで開きます。</dd>
         </div>
-        <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="9" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="10" r="2.5"/><path d="M15.5 14.5A4.5 4.5 0 0 1 21 19"/></svg></div>
-          <h3>ルールは自由に</h3>
-          <p>ふたりでも、最大8人のグループでも。全員そろったら開く、または5人中3人で開く、など選べます。</p>
-        </div>
+        </dl>
+      </div>
+      <div>
+        <div class="sheet" aria-hidden="true"><div class="print" style="--i:0"><picture><source type="image/avif" srcset="../img/p/01-360.avif 360w, ../img/p/01-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/01-360.jpg" srcset="../img/p/01-360.jpg 360w, ../img/p/01-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:1"><picture><source type="image/avif" srcset="../img/p/13-360.avif 360w, ../img/p/13-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/13-360.jpg" srcset="../img/p/13-360.jpg 360w, ../img/p/13-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:2"><picture><source type="image/avif" srcset="../img/p/07-360.avif 360w, ../img/p/07-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/07-360.jpg" srcset="../img/p/07-360.jpg 360w, ../img/p/07-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:3"><picture><source type="image/avif" srcset="../img/p/10-360.avif 360w, ../img/p/10-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/10-360.jpg" srcset="../img/p/10-360.jpg 360w, ../img/p/10-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:4"><picture><source type="image/avif" srcset="../img/p/12-360.avif 360w, ../img/p/12-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/12-360.jpg" srcset="../img/p/12-360.jpg 360w, ../img/p/12-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:5"><picture><source type="image/avif" srcset="../img/p/04-360.avif 360w, ../img/p/04-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/04-360.jpg" srcset="../img/p/04-360.jpg 360w, ../img/p/04-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:6"><picture><source type="image/avif" srcset="../img/p/14-360.avif 360w, ../img/p/14-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/14-360.jpg" srcset="../img/p/14-360.jpg 360w, ../img/p/14-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:7"><picture><source type="image/avif" srcset="../img/p/16-360.avif 360w, ../img/p/16-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/16-360.jpg" srcset="../img/p/16-360.jpg 360w, ../img/p/16-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:8"><picture><source type="image/avif" srcset="../img/p/02-360.avif 360w, ../img/p/02-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/02-360.jpg" srcset="../img/p/02-360.jpg 360w, ../img/p/02-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div></div>
       </div>
     </div>
   </section>
 
-  <section id="made-for">
+  <section class="section" id="made-for" aria-labelledby="made-for-h">
     <div class="wrap">
-      <p class="eyebrow">こんなときに</p>
-      <h2>旅行、夜遊び、そしていつか集まるその日に。</h2>
-      <div class="grid-2">
-        <a class="card" href="../ja/shared-trip-album/">
-          <h3>友だちとの旅行</h3>
-          <p>みんなで撮って、帰ってきて集まるまで誰も見られない。</p>
-          <span class="more">旅行の共有アルバム →</span>
-        </a>
-        <a class="card" href="../ja/disposable-camera-app/">
-          <h3>夜遊び</h3>
-          <p>使い捨てカメラのわくわくを、現像待ちもフィルム代もなしで。</p>
-          <span class="more">使い捨てカメラアプリ →</span>
-        </a>
-      </div>
+      <div class="section-head"><h2 id="made-for-h">旅行、<wbr>夜遊び、<wbr>そして<wbr>いつか集まる<wbr>その日に。</h2></div>
+      <ul class="guides">
+        <li><a href="../ja/shared-trip-album/">
+          <span class="guide-title">友だちと使う旅行の共有アルバム</span>
+          <span class="guide-text">みんなで撮って、帰ってきて集まるまで誰も見られない。</span>
+        </a></li>
+        <li><a href="../ja/disposable-camera-app/">
+          <span class="guide-title">フィルム付きの使い捨てカメラアプリ</span>
+          <span class="guide-text">使い捨てカメラのわくわくを、現像待ちもフィルム代もなしで。</span>
+        </a></li>
+      </ul>
     </div>
   </section>
 
-  <section id="privacy">
+  <section class="section" id="privacy" aria-labelledby="privacy-h">
     <div class="wrap">
-      <div class="band">
-        <h2>約束ではなく、仕組みでプライベート。</h2>
-        <p>アルバムは、みんなのiPhoneに分けて持つ鍵でロックされています。ひとりでは開けず、漏れ出すサーバーもありません。</p>
+      <div class="darkroom">
+        <div>
+          <h2 id="privacy-h">約束ではなく、<wbr>仕組みで<wbr>プライベート。</h2>
+          <p>アルバムは、みんなのiPhoneに分けて持つ鍵でロックされています。ひとりでは開けず、漏れ出すサーバーもありません。</p>
+        </div>
         <ul>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>撮った瞬間からエンドツーエンド暗号化</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>アカウントなし、サーバーなし、広告なし</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>集まったときに写真がiPhoneからiPhoneへ直接届く</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>画面収録中は非表示、スクリーンショットは全員に通知</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>撮った瞬間からエンドツーエンド暗号化</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>アカウントなし、サーバーなし、広告なし</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>集まったときに写真がiPhoneからiPhoneへ直接届く</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>画面収録中は非表示、スクリーンショットは全員に通知</span></li>
         </ul>
       </div>
     </div>
   </section>
 
-  <section>
-    <div class="narrow">
-      <h2>よくある質問</h2>
+  <section class="section" aria-labelledby="faq-h">
+    <div class="wrap faq">
+      <div class="section-head"><h2 id="faq-h">よくある質問</h2></div>
       <details>
         <summary>Two-Keyのアルバムはどうやって開くの？</summary>
         <p>メンバーそれぞれのiPhoneが、アルバムの鍵のかけらを持っています。必要な人数がアプリを開いて同じ場所に集まると、かけらがひとつになり、全員のiPhoneでアルバムが開きます。離れると、またロックされます。</p>

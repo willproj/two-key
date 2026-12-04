@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Two-Key: 함께 있을 때만 열리는 공유 사진 앨범</title>
 <meta name="description" content="연인과 친구들을 위한 공유 사진 앨범. 같은 곳에 다시 모일 때까지 봉인돼 있어요. 지금 찍고, 함께 모여서 보세요. 종단간 암호화로 프라이빗하게. iPhone에 곧 출시돼요.">
 <meta name="robots" content="max-image-preview:large">
@@ -32,7 +32,9 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Two-Key: the photo album you can only open together">
 <meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.classList.add("js")</script>
 <link rel="stylesheet" href="../style.css">
+<script src="../site.js" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -163,9 +165,10 @@
 </script>
 </head>
 <body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="wordmark" href="../ko/" aria-label="Two-Key"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="7.5" cy="12" r="3.5"/><path d="M11 12h10M17 12v3M20 12v2"/></svg>Two-Key</a>
+    <a class="wordmark" href="../ko/"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="23" fill="#2F5D46"/><path fill="#F5F1EA" d="M48.5 18.05A22 22 0 0 0 40.8 60L36 82H48.5Z"/><path fill="#F5F1EA" d="M51.5 18.05A22 22 0 0 1 59.2 60L64 82H51.5Z"/></svg>Two-Key</a>
     <nav aria-label="Main">
       <a href="#how-it-works">사용 방법</a>
       <a class="optional" href="#privacy">개인정보 보호</a>
@@ -174,101 +177,142 @@
   </div>
 </header>
 
-<main>
+<main id="main">
   <section class="hero">
     <div class="wrap">
       <div>
-        <p class="eyebrow">연인과 친구들을 위해</p>
         <h1>함께 있을 때만 열리는 사진 앨범.</h1>
         <p class="lede">지금 찍고, 다시 같은 곳에 모였을 때 보세요. Two-Key는 충분한 인원이 모일 때까지 모든 사진을 봉인해 두었다가, 모두의 iPhone에서 동시에 열어 줘요.</p>
-        <div class="cta">
-          <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>iPhone에 곧 출시</span>
+        <div class="pills">
+          <span class="pill soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>iPhone에 곧 출시</span>
           <span class="pill founding"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="7.5" cy="12" r="3.5"/><path d="M11 12h10M17 12v3M20 12v2"/></svg>첫 10,000 다운로드는 평생 무료</span>
-          <a class="button secondary" href="#how-it-works">사용 방법 보기</a>
+        </div>
+        <div class="cta">
+          <a class="button quiet" href="#how-it-works">사용 방법 보기</a>
         </div>
       </div>
-      <div class="phone" role="img" aria-label="리스본이라는 봉인된 앨범을 보여 주는 Two-Key 앱. 사진 23장이 기다리고 있고, 친구 4명 중 3명이 모이면 열려요">
-        <div class="title">리스본</div>
-        <div class="sub">Sam, Jo 외 1명과 함께</div>
-        <div class="rule"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>4명 중 3명이 모이면 열려요</div>
-        <div class="count"><b>23</b><span>장이 기다리고 있어요</span></div>
-        <div class="tiles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        <div class="open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="9" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="10" r="2.5"/><path d="M15.5 14.5A4.5 4.5 0 0 1 21 19"/></svg>함께 열기</div>
+      <div>
+        <div class="album" data-demo data-need="3" data-state="sealed" style="--progress:0.33"
+             data-here="{n}/{m}명 모임" data-waiting="사람들을 기다리는 중" data-opened="함께 열었어요">
+          <div class="album-head">
+            <div>
+              <div class="album-title">리스본</div>
+              <div class="album-rule">4명 중 3명이 모이면 열려요</div>
+            </div>
+            <svg class="keyhole" viewBox="0 0 100 100" aria-hidden="true"><path class="half left" fill="currentColor" d="M48.5 18.05A22 22 0 0 0 40.8 60L36 82H48.5Z"/><path class="half right" fill="currentColor" d="M51.5 18.05A22 22 0 0 1 59.2 60L64 82H51.5Z"/></svg>
+          </div>
+          <div class="prints" aria-hidden="true"><div class="print" style="--i:0"><picture><source type="image/avif" srcset="../img/p/00-360.avif 360w, ../img/p/00-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/00-360.jpg" srcset="../img/p/00-360.jpg 360w, ../img/p/00-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:1"><picture><source type="image/avif" srcset="../img/p/03-360.avif 360w, ../img/p/03-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/03-360.jpg" srcset="../img/p/03-360.jpg 360w, ../img/p/03-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:2"><picture><source type="image/avif" srcset="../img/p/02-360.avif 360w, ../img/p/02-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/02-360.jpg" srcset="../img/p/02-360.jpg 360w, ../img/p/02-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:3"><picture><source type="image/avif" srcset="../img/p/05-360.avif 360w, ../img/p/05-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/05-360.jpg" srcset="../img/p/05-360.jpg 360w, ../img/p/05-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:4"><picture><source type="image/avif" srcset="../img/p/06-360.avif 360w, ../img/p/06-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/06-360.jpg" srcset="../img/p/06-360.jpg 360w, ../img/p/06-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:5"><picture><source type="image/avif" srcset="../img/p/08-360.avif 360w, ../img/p/08-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/08-360.jpg" srcset="../img/p/08-360.jpg 360w, ../img/p/08-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:6"><picture><source type="image/avif" srcset="../img/p/09-360.avif 360w, ../img/p/09-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/09-360.jpg" srcset="../img/p/09-360.jpg 360w, ../img/p/09-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:7"><picture><source type="image/avif" srcset="../img/p/11-360.avif 360w, ../img/p/11-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/11-360.jpg" srcset="../img/p/11-360.jpg 360w, ../img/p/11-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:8"><picture><source type="image/avif" srcset="../img/p/15-360.avif 360w, ../img/p/15-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/15-360.jpg" srcset="../img/p/15-360.jpg 360w, ../img/p/15-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div></div>
+          <p class="album-stats"><span>지난번 이후 새 항목 9개</span><span>떨어져 지낸 지 41일</span></p>
+          <ul class="friends" aria-label="Sam, Jo 외 1명과 함께">
+          <li><span class="friend" data-friend="you" aria-pressed="true"><span class="face" aria-hidden="true">나</span>나<span class="tick">도착</span></span></li>
+          <li><button type="button" class="friend" data-friend="sam" aria-pressed="false"><span class="face" aria-hidden="true">S</span>Sam<span class="tick" aria-hidden="true">도착</span></button></li>
+          <li><button type="button" class="friend" data-friend="jo" aria-pressed="false"><span class="face" aria-hidden="true">J</span>Jo<span class="tick" aria-hidden="true">도착</span></button></li>
+          <li><button type="button" class="friend" data-friend="alex" aria-pressed="false"><span class="face" aria-hidden="true">A</span>Alex<span class="tick" aria-hidden="true">도착</span></button></li>
+          </ul>
+          <div class="open-row needs-js">
+            <p class="album-status" role="status" data-status>1/3명 모임</p>
+            <button type="button" class="button" data-open disabled>함께 열기</button>
+          </div>
+        </div>
+        <p class="try-hint needs-js">직접 해 보세요: 친구를 탭해서 불러오세요.</p>
       </div>
     </div>
   </section>
 
-  <section id="how-it-works">
+  <section class="section" id="how-it-works" aria-labelledby="how-h">
     <div class="wrap">
-      <p class="eyebrow">사용 방법</p>
-      <h2>따로 찍고, 함께 열기.</h2>
-      <div class="grid-3">
-        <div class="card">
-          <div class="step-number">1</div>
+      <div class="section-head"><h2 id="how-h">따로 찍고, 함께 열기.</h2></div>
+      <ol class="steps">
+        <li>
           <h3>직접 만나서 만들어요</h3>
           <p>앨범을 만드는 사람이 코드를 보여 주면, 그 자리에 있는 모두가 스캔해요. 그 자리에 있던 사람만 앨범에 들어올 수 있어요.</p>
-        </div>
-        <div class="card">
-          <div class="step-number">2</div>
+        </li>
+        <li>
           <h3>언제든 사진 추가</h3>
           <p>앱 카메라로 찍거나 보관함에서 추가하세요. 바로 봉인돼요. 나조차 몰래 볼 수 없어요.</p>
-        </div>
-        <div class="card">
-          <div class="step-number">3</div>
+        </li>
+        <li>
           <h3>모여서 열기</h3>
           <p>충분한 인원이 모이면 모두의 iPhone에서 앨범이 열리고 새로운 사진을 보여 줘요. 흩어지면 다시 잠겨요.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="rule-h">
+    <div class="wrap rule">
+      <div class="section-head">
+        <h2 id="rule-h">우리만의 규칙</h2>
+        <p>둘이서, 또는 최대 8명 그룹으로. 모두 모였을 때 열거나, 5명 중 3명만 모여도 열 수 있어요.</p>
+      </div>
+      <div class="rule-panel" data-rule data-both="두 사람이 함께 있으면 열려요" data-all="{n}명 모두 모이면 열려요"
+           data-any="{m}명 중 {n}명이 모이면 열려요" data-people="{n}명">
+        <div class="people" aria-hidden="true"><span class="person needed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span><span class="person needed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span><span class="person needed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span><span class="person"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span><span class="person"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span></div>
+        <p class="rule-sentence" aria-live="polite">5명 중 3명이 모이면 열려요</p>
+        <div class="needs-js">
+          <fieldset class="segmented">
+            <legend class="visually-hidden">몇 명이 모여야 열릴지 정하세요.</legend>
+            <label><input type="radio" name="rule-mode" value="all">모두 모였을 때</label>
+            <label><input type="radio" name="rule-mode" value="most" checked>과반수가 모였을 때</label>
+          </fieldset>
+          <div class="size-row">
+            <label for="rule-size">그룹 인원</label>
+            <input type="range" id="rule-size" min="2" max="8" value="5" step="1" aria-valuetext="5명">
+            <output for="rule-size">5명</output>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section>
-    <div class="wrap">
-      <p class="eyebrow">앱 안에는</p>
-      <h2>필름 같은 감성을 주는 작은 디테일.</h2>
-      <div class="grid-2">
-        <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-2.5h6L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <h3>디카 카메라</h3>
-          <p>2000년대 초반의 따뜻하고 거친 감성을 iPhone 최대 해상도로, 모든 렌즈에서. 원하면 빛나는 주황색 날짜도 넣을 수 있어요.</p>
+  <section class="section" aria-labelledby="inside-h">
+    <div class="wrap inside">
+      <div>
+        <div class="section-head"><h2 id="inside-h">필름 같은 감성을 주는 작은 디테일.</h2></div>
+        <dl class="features">
+        <div class="feature">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-2.5h6L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
+          <dt>디카 카메라</dt>
+          <dd>2000년대 초반의 따뜻하고 거친 감성을 iPhone 최대 해상도로, 모든 렌즈에서. 원하면 빛나는 주황색 날짜도 넣을 수 있어요.</dd>
         </div>
-        <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 4v16M16 4v16M4 9h4M4 15h4M16 9h4M16 15h4"/></svg></div>
-          <h3>필름 모드</h3>
-          <p>일회용 카메라처럼 여행에 12컷, 24컷, 36컷을 정해 보세요. 다시 모이면 현상돼요.</p>
+        <div class="feature">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 4v16M16 4v16M4 9h4M4 15h4M16 9h4M16 15h4"/></svg></div>
+          <dt>필름 모드</dt>
+          <dd>일회용 카메라처럼 여행에 12컷, 24컷, 36컷을 정해 보세요. 다시 모이면 현상돼요.</dd>
         </div>
-        <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="6" width="17" height="12" rx="2"/><path d="m4 7 8 6 8-6"/></svg></div>
-          <h3>봉인된 메모</h3>
-          <p>다시 만날 때를 위해 몇 줄 남겨 보세요. 사진과 함께 서명과 날짜가 담겨 열려요.</p>
+        <div class="feature">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="6" width="17" height="12" rx="2"/><path d="m4 7 8 6 8-6"/></svg></div>
+          <dt>봉인된 메모</dt>
+          <dd>다시 만날 때를 위해 몇 줄 남겨 보세요. 사진과 함께 서명과 날짜가 담겨 열려요.</dd>
         </div>
-        <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="9" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="10" r="2.5"/><path d="M15.5 14.5A4.5 4.5 0 0 1 21 19"/></svg></div>
-          <h3>우리만의 규칙</h3>
-          <p>둘이서, 또는 최대 8명 그룹으로. 모두 모였을 때 열거나, 5명 중 3명만 모여도 열 수 있어요.</p>
-        </div>
+        </dl>
+      </div>
+      <div>
+        <div class="sheet" aria-hidden="true"><div class="print" style="--i:0"><picture><source type="image/avif" srcset="../img/p/01-360.avif 360w, ../img/p/01-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/01-360.jpg" srcset="../img/p/01-360.jpg 360w, ../img/p/01-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:1"><picture><source type="image/avif" srcset="../img/p/13-360.avif 360w, ../img/p/13-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/13-360.jpg" srcset="../img/p/13-360.jpg 360w, ../img/p/13-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:2"><picture><source type="image/avif" srcset="../img/p/07-360.avif 360w, ../img/p/07-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/07-360.jpg" srcset="../img/p/07-360.jpg 360w, ../img/p/07-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:3"><picture><source type="image/avif" srcset="../img/p/10-360.avif 360w, ../img/p/10-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/10-360.jpg" srcset="../img/p/10-360.jpg 360w, ../img/p/10-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:4"><picture><source type="image/avif" srcset="../img/p/12-360.avif 360w, ../img/p/12-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/12-360.jpg" srcset="../img/p/12-360.jpg 360w, ../img/p/12-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:5"><picture><source type="image/avif" srcset="../img/p/04-360.avif 360w, ../img/p/04-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/04-360.jpg" srcset="../img/p/04-360.jpg 360w, ../img/p/04-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:6"><picture><source type="image/avif" srcset="../img/p/14-360.avif 360w, ../img/p/14-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/14-360.jpg" srcset="../img/p/14-360.jpg 360w, ../img/p/14-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:7"><picture><source type="image/avif" srcset="../img/p/16-360.avif 360w, ../img/p/16-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/16-360.jpg" srcset="../img/p/16-360.jpg 360w, ../img/p/16-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:8"><picture><source type="image/avif" srcset="../img/p/02-360.avif 360w, ../img/p/02-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/02-360.jpg" srcset="../img/p/02-360.jpg 360w, ../img/p/02-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div></div>
       </div>
     </div>
   </section>
 
-  <section id="privacy">
+  <section class="section" id="privacy" aria-labelledby="privacy-h">
     <div class="wrap">
-      <div class="band">
-        <h2>약속이 아닌 구조로 지키는 프라이버시.</h2>
-        <p>앨범은 여러분의 iPhone에 나눠 가진 열쇠로 잠겨 있어요. 누구도 혼자 열 수 없고, 사진이 새어 나갈 서버도 없어요.</p>
+      <div class="darkroom">
+        <div>
+          <h2 id="privacy-h">약속이 아닌 구조로 지키는 프라이버시.</h2>
+          <p>앨범은 여러분의 iPhone에 나눠 가진 열쇠로 잠겨 있어요. 누구도 혼자 열 수 없고, 사진이 새어 나갈 서버도 없어요.</p>
+        </div>
         <ul>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>찍는 순간부터 종단간 암호화</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>계정 없음, 서버 없음, 광고 없음</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>만나면 사진이 iPhone에서 iPhone으로 바로 전송</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>화면 녹화 시 숨김, 스크린샷은 모두에게 알림</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>찍는 순간부터 종단간 암호화</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>계정 없음, 서버 없음, 광고 없음</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>만나면 사진이 iPhone에서 iPhone으로 바로 전송</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>화면 녹화 시 숨김, 스크린샷은 모두에게 알림</span></li>
         </ul>
       </div>
     </div>
   </section>
 
-  <section>
-    <div class="narrow">
-      <h2>자주 묻는 질문</h2>
+  <section class="section" aria-labelledby="faq-h">
+    <div class="wrap faq">
+      <div class="section-head"><h2 id="faq-h">자주 묻는 질문</h2></div>
       <details>
         <summary>Two-Key 앨범은 어떻게 열리나요?</summary>
         <p>멤버 각자의 iPhone이 앨범 열쇠의 조각을 하나씩 가지고 있어요. 충분한 인원이 앱을 열고 같은 곳에 모이면 조각이 합쳐져 모두의 iPhone에서 앨범이 열려요. 흩어지면 다시 잠겨요.</p>

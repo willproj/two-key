@@ -2,7 +2,7 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Two-Key：只有在一起時才能打開的共用相簿</title>
 <meta name="description" content="給情侶和朋友的共用相簿，在你們再次相聚前都會保持封存。現在拍，一起看。端對端加密，私密安全，即將登陸 iPhone。">
 <meta name="robots" content="max-image-preview:large">
@@ -32,7 +32,9 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Two-Key: the photo album you can only open together">
 <meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.classList.add("js")</script>
 <link rel="stylesheet" href="../style.css">
+<script src="../site.js" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -163,9 +165,10 @@
 </script>
 </head>
 <body>
+<a class="skip" href="#main">跳至主要內容</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="wordmark" href="../zh-hant/" aria-label="Two-Key"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="7.5" cy="12" r="3.5"/><path d="M11 12h10M17 12v3M20 12v2"/></svg>Two-Key</a>
+    <a class="wordmark" href="../zh-hant/"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="23" fill="#2F5D46"/><path fill="#F5F1EA" d="M48.5 18.05A22 22 0 0 0 40.8 60L36 82H48.5Z"/><path fill="#F5F1EA" d="M51.5 18.05A22 22 0 0 1 59.2 60L64 82H51.5Z"/></svg>Two-Key</a>
     <nav aria-label="Main">
       <a href="#how-it-works">運作方式</a>
       <a class="optional" href="#privacy">隱私權</a>
@@ -174,101 +177,142 @@
   </div>
 </header>
 
-<main>
+<main id="main">
   <section class="hero">
     <div class="wrap">
       <div>
-        <p class="eyebrow">給情侶和朋友</p>
-        <h1>只有在一起時才能打開的相簿。</h1>
+        <h1>只有<wbr>在一起時<wbr>才能打開的<wbr>相簿。</h1>
         <p class="lede">現在拍，等你們再次聚在同一個地方時再看。Two-Key 會把每張照片封存起來，直到足夠多的人相聚，再同時在每個人的 iPhone 上打開。</p>
-        <div class="cta">
-          <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>即將登陸 iPhone</span>
+        <div class="pills">
+          <span class="pill soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>即將登陸 iPhone</span>
           <span class="pill founding"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="7.5" cy="12" r="3.5"/><path d="M11 12h10M17 12v3M20 12v2"/></svg>前 10,000 次下載永久免費</span>
-          <a class="button secondary" href="#how-it-works">看看怎麼運作</a>
+        </div>
+        <div class="cta">
+          <a class="button quiet" href="#how-it-works">看看怎麼運作</a>
         </div>
       </div>
-      <div class="phone" role="img" aria-label="Two-Key App 顯示一本名為里斯本的封存相簿，有 23 張照片等待中，4 位朋友中任意 3 位在一起時就會打開">
-        <div class="title">里斯本</div>
-        <div class="sub">和 Sam、Jo 以及另外 1 人</div>
-        <div class="rule"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>4 人中任意 3 人在一起時打開</div>
-        <div class="count"><b>23</b><span>張等待中</span></div>
-        <div class="tiles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        <div class="open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="9" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="10" r="2.5"/><path d="M15.5 14.5A4.5 4.5 0 0 1 21 19"/></svg>一起打開</div>
+      <div>
+        <div class="album" data-demo data-need="3" data-state="sealed" style="--progress:0.33"
+             data-here="{n}/{m} 人在場" data-waiting="正在等待大家" data-opened="一起打開了">
+          <div class="album-head">
+            <div>
+              <div class="album-title">里斯本</div>
+              <div class="album-rule">4 人中任意 3 人在一起時打開</div>
+            </div>
+            <svg class="keyhole" viewBox="0 0 100 100" aria-hidden="true"><path class="half left" fill="currentColor" d="M48.5 18.05A22 22 0 0 0 40.8 60L36 82H48.5Z"/><path class="half right" fill="currentColor" d="M51.5 18.05A22 22 0 0 1 59.2 60L64 82H51.5Z"/></svg>
+          </div>
+          <div class="prints" aria-hidden="true"><div class="print" style="--i:0"><picture><source type="image/avif" srcset="../img/p/00-360.avif 360w, ../img/p/00-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/00-360.jpg" srcset="../img/p/00-360.jpg 360w, ../img/p/00-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:1"><picture><source type="image/avif" srcset="../img/p/03-360.avif 360w, ../img/p/03-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/03-360.jpg" srcset="../img/p/03-360.jpg 360w, ../img/p/03-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:2"><picture><source type="image/avif" srcset="../img/p/02-360.avif 360w, ../img/p/02-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/02-360.jpg" srcset="../img/p/02-360.jpg 360w, ../img/p/02-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:3"><picture><source type="image/avif" srcset="../img/p/05-360.avif 360w, ../img/p/05-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/05-360.jpg" srcset="../img/p/05-360.jpg 360w, ../img/p/05-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:4"><picture><source type="image/avif" srcset="../img/p/06-360.avif 360w, ../img/p/06-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/06-360.jpg" srcset="../img/p/06-360.jpg 360w, ../img/p/06-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:5"><picture><source type="image/avif" srcset="../img/p/08-360.avif 360w, ../img/p/08-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/08-360.jpg" srcset="../img/p/08-360.jpg 360w, ../img/p/08-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:6"><picture><source type="image/avif" srcset="../img/p/09-360.avif 360w, ../img/p/09-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/09-360.jpg" srcset="../img/p/09-360.jpg 360w, ../img/p/09-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:7"><picture><source type="image/avif" srcset="../img/p/11-360.avif 360w, ../img/p/11-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/11-360.jpg" srcset="../img/p/11-360.jpg 360w, ../img/p/11-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:8"><picture><source type="image/avif" srcset="../img/p/15-360.avif 360w, ../img/p/15-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/15-360.jpg" srcset="../img/p/15-360.jpg 360w, ../img/p/15-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div></div>
+          <p class="album-stats"><span>自上次以來新增 9 項</span><span>分開了 41 天</span></p>
+          <ul class="friends" aria-label="和 Sam、Jo 以及另外 1 人">
+          <li><span class="friend" data-friend="you" aria-pressed="true"><span class="face" aria-hidden="true">你</span>你<span class="tick">在場</span></span></li>
+          <li><button type="button" class="friend" data-friend="sam" aria-pressed="false"><span class="face" aria-hidden="true">S</span>Sam<span class="tick" aria-hidden="true">在場</span></button></li>
+          <li><button type="button" class="friend" data-friend="jo" aria-pressed="false"><span class="face" aria-hidden="true">J</span>Jo<span class="tick" aria-hidden="true">在場</span></button></li>
+          <li><button type="button" class="friend" data-friend="alex" aria-pressed="false"><span class="face" aria-hidden="true">A</span>Alex<span class="tick" aria-hidden="true">在場</span></button></li>
+          </ul>
+          <div class="open-row needs-js">
+            <p class="album-status" role="status" data-status>1/3 人在場</p>
+            <button type="button" class="button" data-open disabled>一起打開</button>
+          </div>
+        </div>
+        <p class="try-hint needs-js">試試看：點一下朋友，讓他們到場。</p>
       </div>
     </div>
   </section>
 
-  <section id="how-it-works">
+  <section class="section" id="how-it-works" aria-labelledby="how-h">
     <div class="wrap">
-      <p class="eyebrow">運作方式</p>
-      <h2>分開拍，一起開。</h2>
-      <div class="grid-3">
-        <div class="card">
-          <div class="step-number">1</div>
+      <div class="section-head"><h2 id="how-h">分開拍，<wbr>一起開。</h2></div>
+      <ol class="steps">
+        <li>
           <h3>當面建立</h3>
           <p>建立相簿的人會顯示一組代碼，在場的每個人都掃描它。只有當時在場的人才能加入。</p>
-        </div>
-        <div class="card">
-          <div class="step-number">2</div>
+        </li>
+        <li>
           <h3>隨時加入照片</h3>
           <p>用 App 的相機拍，或從圖庫加入。照片會立刻封存，連你自己也不能偷看。</p>
-        </div>
-        <div class="card">
-          <div class="step-number">3</div>
+        </li>
+        <li>
           <h3>相聚才能解鎖</h3>
           <p>當足夠多的人在一起時，相簿會在每個人的 iPhone 上打開並顯示新內容。分開後就會再次上鎖。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="rule-h">
+    <div class="wrap rule">
+      <div class="section-head">
+        <h2 id="rule-h">你們的規則</h2>
+        <p>兩個人，或最多 8 人的團體。可以全員到齊才打開，也可以 5 人中 3 人就打開。</p>
+      </div>
+      <div class="rule-panel" data-rule data-both="你們兩個在一起時打開" data-all="{n} 人全員到齊時打開"
+           data-any="{m} 人中任意 {n} 人在一起時打開" data-people="{n} 人">
+        <div class="people" aria-hidden="true"><span class="person needed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span><span class="person needed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span><span class="person needed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span><span class="person"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span><span class="person"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span></div>
+        <p class="rule-sentence" aria-live="polite">5 人中任意 3 人在一起時打開</p>
+        <div class="needs-js">
+          <fieldset class="segmented">
+            <legend class="visually-hidden">選擇需要多少人在一起。</legend>
+            <label><input type="radio" name="rule-mode" value="all">全員到齊</label>
+            <label><input type="radio" name="rule-mode" value="most" checked>過半數到齊</label>
+          </fieldset>
+          <div class="size-row">
+            <label for="rule-size">團體人數</label>
+            <input type="range" id="rule-size" min="2" max="8" value="5" step="1" aria-valuetext="5 人">
+            <output for="rule-size">5 人</output>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section>
-    <div class="wrap">
-      <p class="eyebrow">App 裡有什麼</p>
-      <h2>讓它像底片一樣的小細節。</h2>
-      <div class="grid-2">
-        <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-2.5h6L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <h3>數位相機風格相機</h3>
-          <p>2000 年代初溫暖又帶顆粒的質感，以 iPhone 最高解析度拍攝，每顆鏡頭都能用。也可以加上發光的橘色日期。</p>
+  <section class="section" aria-labelledby="inside-h">
+    <div class="wrap inside">
+      <div>
+        <div class="section-head"><h2 id="inside-h">讓它像底片<wbr>一樣的<wbr>小細節。</h2></div>
+        <dl class="features">
+        <div class="feature">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-2.5h6L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
+          <dt>數位相機風格相機</dt>
+          <dd>2000 年代初溫暖又帶顆粒的質感，以 iPhone 最高解析度拍攝，每顆鏡頭都能用。也可以加上發光的橘色日期。</dd>
         </div>
-        <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 4v16M16 4v16M4 9h4M4 15h4M16 9h4M16 15h4"/></svg></div>
-          <h3>底片模式</h3>
-          <p>像拋棄式相機一樣，為旅行設定 12、24 或 36 張。等你們再次相聚時就會沖洗出來。</p>
+        <div class="feature">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 4v16M16 4v16M4 9h4M4 15h4M16 9h4M16 15h4"/></svg></div>
+          <dt>底片模式</dt>
+          <dd>像拋棄式相機一樣，為旅行設定 12、24 或 36 張。等你們再次相聚時就會沖洗出來。</dd>
         </div>
-        <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="6" width="17" height="12" rx="2"/><path d="m4 7 8 6 8-6"/></svg></div>
-          <h3>封存便條</h3>
-          <p>為重聚寫下幾句話，會和照片一起打開，附上署名和日期。</p>
+        <div class="feature">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="6" width="17" height="12" rx="2"/><path d="m4 7 8 6 8-6"/></svg></div>
+          <dt>封存便條</dt>
+          <dd>為重聚寫下幾句話，會和照片一起打開，附上署名和日期。</dd>
         </div>
-        <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="9" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="10" r="2.5"/><path d="M15.5 14.5A4.5 4.5 0 0 1 21 19"/></svg></div>
-          <h3>你們的規則</h3>
-          <p>兩個人，或最多 8 人的團體。可以全員到齊才打開，也可以 5 人中 3 人就打開。</p>
-        </div>
+        </dl>
+      </div>
+      <div>
+        <div class="sheet" aria-hidden="true"><div class="print" style="--i:0"><picture><source type="image/avif" srcset="../img/p/01-360.avif 360w, ../img/p/01-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/01-360.jpg" srcset="../img/p/01-360.jpg 360w, ../img/p/01-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:1"><picture><source type="image/avif" srcset="../img/p/13-360.avif 360w, ../img/p/13-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/13-360.jpg" srcset="../img/p/13-360.jpg 360w, ../img/p/13-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:2"><picture><source type="image/avif" srcset="../img/p/07-360.avif 360w, ../img/p/07-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/07-360.jpg" srcset="../img/p/07-360.jpg 360w, ../img/p/07-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:3"><picture><source type="image/avif" srcset="../img/p/10-360.avif 360w, ../img/p/10-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/10-360.jpg" srcset="../img/p/10-360.jpg 360w, ../img/p/10-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:4"><picture><source type="image/avif" srcset="../img/p/12-360.avif 360w, ../img/p/12-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/12-360.jpg" srcset="../img/p/12-360.jpg 360w, ../img/p/12-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:5"><picture><source type="image/avif" srcset="../img/p/04-360.avif 360w, ../img/p/04-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/04-360.jpg" srcset="../img/p/04-360.jpg 360w, ../img/p/04-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:6"><picture><source type="image/avif" srcset="../img/p/14-360.avif 360w, ../img/p/14-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/14-360.jpg" srcset="../img/p/14-360.jpg 360w, ../img/p/14-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:7"><picture><source type="image/avif" srcset="../img/p/16-360.avif 360w, ../img/p/16-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/16-360.jpg" srcset="../img/p/16-360.jpg 360w, ../img/p/16-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:8"><picture><source type="image/avif" srcset="../img/p/02-360.avif 360w, ../img/p/02-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/02-360.jpg" srcset="../img/p/02-360.jpg 360w, ../img/p/02-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div></div>
       </div>
     </div>
   </section>
 
-  <section id="privacy">
+  <section class="section" id="privacy" aria-labelledby="privacy-h">
     <div class="wrap">
-      <div class="band">
-        <h2>隱私來自設計，而不是承諾。</h2>
-        <p>相簿用一把分散在你們手機上的鑰匙鎖住。沒有人能單獨打開，也沒有任何伺服器會讓照片外洩。</p>
+      <div class="darkroom">
+        <div>
+          <h2 id="privacy-h">隱私來自設計，<wbr>而不是承諾。</h2>
+          <p>相簿用一把分散在你們手機上的鑰匙鎖住。沒有人能單獨打開，也沒有任何伺服器會讓照片外洩。</p>
+        </div>
         <ul>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>拍下的那一刻就端對端加密</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>不用帳號、沒有伺服器、沒有廣告</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>相聚時照片直接在手機之間傳送</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>螢幕錄影時隱藏，截圖會通知所有人</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>拍下的那一刻就端對端加密</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>不用帳號、沒有伺服器、沒有廣告</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>相聚時照片直接在手機之間傳送</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>螢幕錄影時隱藏，截圖會通知所有人</span></li>
         </ul>
       </div>
     </div>
   </section>
 
-  <section>
-    <div class="narrow">
-      <h2>常見問題</h2>
+  <section class="section" aria-labelledby="faq-h">
+    <div class="wrap faq">
+      <div class="section-head"><h2 id="faq-h">常見問題</h2></div>
       <details>
         <summary>Two-Key 相簿怎麼打開？</summary>
         <p>每位成員的 iPhone 都持有一塊相簿鑰匙碎片。當足夠多的人打開 App 並在同一個地方時，碎片會合而為一，相簿就會在每個人的 iPhone 上打開。分開後就會再次上鎖。</p>

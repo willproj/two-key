@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Two-Key: the shared photo album you can only open together</title>
 <meta name="description" content="A shared photo album for couples and friend groups that stays sealed until you're back together. Private, end-to-end encrypted, coming soon to iPhone.">
 <meta name="robots" content="max-image-preview:large">
@@ -32,7 +32,9 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Two-Key: the photo album you can only open together">
 <meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.classList.add("js")</script>
 <link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -163,9 +165,10 @@
 </script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="wordmark" href="./" aria-label="Two-Key"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="7.5" cy="12" r="3.5"/><path d="M11 12h10M17 12v3M20 12v2"/></svg>Two-Key</a>
+    <a class="wordmark" href="./"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="23" fill="#2F5D46"/><path fill="#F5F1EA" d="M48.5 18.05A22 22 0 0 0 40.8 60L36 82H48.5Z"/><path fill="#F5F1EA" d="M51.5 18.05A22 22 0 0 1 59.2 60L64 82H51.5Z"/></svg>Two-Key</a>
     <nav aria-label="Main">
       <a href="#how-it-works">How it works</a>
       <a class="optional" href="#privacy">Privacy</a>
@@ -174,160 +177,190 @@
   </div>
 </header>
 
-<main>
+<main id="main">
   <section class="hero">
     <div class="wrap">
       <div>
-        <p class="eyebrow">For couples and friend groups</p>
         <h1>The photo album you can only open together.</h1>
         <p class="lede">Take photos now. See them when you're back in the same place. Two-Key keeps every shot sealed until enough of you meet up, then opens on everyone's phone at once.</p>
-        <div class="cta">
-          <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>Coming soon to iPhone</span>
+        <div class="pills">
+          <span class="pill soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>Coming soon to iPhone</span>
           <span class="pill founding"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="7.5" cy="12" r="3.5"/><path d="M11 12h10M17 12v3M20 12v2"/></svg>Free forever for the first 10,000 downloads</span>
-          <a class="button secondary" href="#how-it-works">See how it works</a>
+        </div>
+        <div class="cta">
+          <a class="button quiet" href="#how-it-works">See how it works</a>
         </div>
       </div>
-      <div class="phone" role="img" aria-label="The Two-Key app showing a sealed album called Lisbon with 23 photos waiting, which opens when any 3 of 4 friends are together">
-        <div class="title">Lisbon</div>
-        <div class="sub">With Sam, Jo + 1</div>
-        <div class="rule"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Opens when any 3 of 4 are together</div>
-        <div class="count"><b>23</b><span>photos waiting</span></div>
-        <div class="tiles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        <div class="open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="9" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="10" r="2.5"/><path d="M15.5 14.5A4.5 4.5 0 0 1 21 19"/></svg>Open together</div>
+      <div>
+        <div class="album" data-demo data-need="3" data-state="sealed" style="--progress:0.33"
+             data-here="{n} of {m} here" data-waiting="Waiting for people" data-opened="Opened together">
+          <div class="album-head">
+            <div>
+              <div class="album-title">Lisbon</div>
+              <div class="album-rule">Opens when any 3 of 4 are together</div>
+            </div>
+            <svg class="keyhole" viewBox="0 0 100 100" aria-hidden="true"><path class="half left" fill="currentColor" d="M48.5 18.05A22 22 0 0 0 40.8 60L36 82H48.5Z"/><path class="half right" fill="currentColor" d="M51.5 18.05A22 22 0 0 1 59.2 60L64 82H51.5Z"/></svg>
+          </div>
+          <div class="prints" aria-hidden="true"><div class="print" style="--i:0"><picture><source type="image/avif" srcset="img/p/00-360.avif 360w, img/p/00-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="img/p/00-360.jpg" srcset="img/p/00-360.jpg 360w, img/p/00-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:1"><picture><source type="image/avif" srcset="img/p/03-360.avif 360w, img/p/03-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="img/p/03-360.jpg" srcset="img/p/03-360.jpg 360w, img/p/03-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:2"><picture><source type="image/avif" srcset="img/p/02-360.avif 360w, img/p/02-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="img/p/02-360.jpg" srcset="img/p/02-360.jpg 360w, img/p/02-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:3"><picture><source type="image/avif" srcset="img/p/05-360.avif 360w, img/p/05-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="img/p/05-360.jpg" srcset="img/p/05-360.jpg 360w, img/p/05-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:4"><picture><source type="image/avif" srcset="img/p/06-360.avif 360w, img/p/06-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="img/p/06-360.jpg" srcset="img/p/06-360.jpg 360w, img/p/06-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:5"><picture><source type="image/avif" srcset="img/p/08-360.avif 360w, img/p/08-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="img/p/08-360.jpg" srcset="img/p/08-360.jpg 360w, img/p/08-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:6"><picture><source type="image/avif" srcset="img/p/09-360.avif 360w, img/p/09-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="img/p/09-360.jpg" srcset="img/p/09-360.jpg 360w, img/p/09-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:7"><picture><source type="image/avif" srcset="img/p/11-360.avif 360w, img/p/11-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="img/p/11-360.jpg" srcset="img/p/11-360.jpg 360w, img/p/11-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:8"><picture><source type="image/avif" srcset="img/p/15-360.avif 360w, img/p/15-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="img/p/15-360.jpg" srcset="img/p/15-360.jpg 360w, img/p/15-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div></div>
+          <p class="album-stats"><span>9 new since last time</span><span>41 days apart</span></p>
+          <ul class="friends" aria-label="With Sam, Jo + 1">
+          <li><span class="friend" data-friend="you" aria-pressed="true"><span class="face" aria-hidden="true">Y</span>You<span class="tick">Here</span></span></li>
+          <li><button type="button" class="friend" data-friend="sam" aria-pressed="false"><span class="face" aria-hidden="true">S</span>Sam<span class="tick" aria-hidden="true">Here</span></button></li>
+          <li><button type="button" class="friend" data-friend="jo" aria-pressed="false"><span class="face" aria-hidden="true">J</span>Jo<span class="tick" aria-hidden="true">Here</span></button></li>
+          <li><button type="button" class="friend" data-friend="alex" aria-pressed="false"><span class="face" aria-hidden="true">A</span>Alex<span class="tick" aria-hidden="true">Here</span></button></li>
+          </ul>
+          <div class="open-row needs-js">
+            <p class="album-status" role="status" data-status>1 of 3 here</p>
+            <button type="button" class="button" data-open disabled>Open together</button>
+          </div>
+        </div>
+        <p class="try-hint needs-js">Try it: tap your friends to bring them here.</p>
       </div>
     </div>
   </section>
 
-  <section id="how-it-works">
+  <section class="section" id="how-it-works" aria-labelledby="how-h">
     <div class="wrap">
-      <p class="eyebrow">How it works</p>
-      <h2>Shoot apart. Open together.</h2>
-      <div class="grid-3">
-        <div class="card">
-          <div class="step-number">1</div>
+      <div class="section-head"><h2 id="how-h">Shoot apart. Open together.</h2></div>
+      <ol class="steps">
+        <li>
           <h3>Make it in person</h3>
           <p>Whoever starts the album shows a code. Everyone who's there scans it. Only people who were physically there can ever be in it.</p>
-        </div>
-        <div class="card">
-          <div class="step-number">2</div>
+        </li>
+        <li>
           <h3>Add photos any time</h3>
           <p>Take them with the built-in camera or add them from your library. They're sealed straight away. Not even you can peek.</p>
-        </div>
-        <div class="card">
-          <div class="step-number">3</div>
+        </li>
+        <li>
           <h3>Meet up to unlock</h3>
           <p>When enough of you are together, the album opens on everyone's phone and shows what's new. Go your separate ways and it locks again.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="rule-h">
+    <div class="wrap rule">
+      <div class="section-head">
+        <h2 id="rule-h">Your rule</h2>
+        <p>Two of you, or a group of up to 8. Open when everyone's there, or when any 3 of 5 are.</p>
+      </div>
+      <div class="rule-panel" data-rule data-both="Opens when you're both together" data-all="Opens when all {n} of you are together"
+           data-any="Opens when any {n} of {m} are together" data-people="{n} people">
+        <div class="people" aria-hidden="true"><span class="person needed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span><span class="person needed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span><span class="person needed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span><span class="person"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span><span class="person"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span></div>
+        <p class="rule-sentence" aria-live="polite">Opens when any 3 of 5 are together</p>
+        <div class="needs-js">
+          <fieldset class="segmented">
+            <legend class="visually-hidden">Choose how many of you need to be together.</legend>
+            <label><input type="radio" name="rule-mode" value="all">Everyone together</label>
+            <label><input type="radio" name="rule-mode" value="most" checked>Most of you</label>
+          </fieldset>
+          <div class="size-row">
+            <label for="rule-size">Group size</label>
+            <input type="range" id="rule-size" min="2" max="8" value="5" step="1" aria-valuetext="5 people">
+            <output for="rule-size">5 people</output>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section>
-    <div class="wrap">
-      <p class="eyebrow">What's inside</p>
-      <h2>Small things that make it feel like film.</h2>
-      <div class="grid-2">
-        <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-2.5h6L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <h3>A digicam camera</h3>
-          <p>A warm, grainy early-2000s look at your iPhone's full resolution, on every lens. Add the glowing orange date if you like.</p>
+  <section class="section" aria-labelledby="inside-h">
+    <div class="wrap inside">
+      <div>
+        <div class="section-head"><h2 id="inside-h">Small things that make it feel like film.</h2></div>
+        <dl class="features">
+        <div class="feature">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-2.5h6L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
+          <dt>A digicam camera</dt>
+          <dd>A warm, grainy early-2000s look at your iPhone's full resolution, on every lens. Add the glowing orange date if you like.</dd>
         </div>
-        <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 4v16M16 4v16M4 9h4M4 15h4M16 9h4M16 15h4"/></svg></div>
-          <h3>Film roll mode</h3>
-          <p>Give yourself 12, 24 or 36 shots for a trip, like a disposable camera. The roll develops when you're back together.</p>
+        <div class="feature">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 4v16M16 4v16M4 9h4M4 15h4M16 9h4M16 15h4"/></svg></div>
+          <dt>Film roll mode</dt>
+          <dd>Give yourself 12, 24 or 36 shots for a trip, like a disposable camera. The roll develops when you're back together.</dd>
         </div>
-        <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="6" width="17" height="12" rx="2"/><path d="m4 7 8 6 8-6"/></svg></div>
-          <h3>Sealed notes</h3>
-          <p>Write a few lines for when you're back. They open with the photos, signed and dated.</p>
+        <div class="feature">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="6" width="17" height="12" rx="2"/><path d="m4 7 8 6 8-6"/></svg></div>
+          <dt>Sealed notes</dt>
+          <dd>Write a few lines for when you're back. They open with the photos, signed and dated.</dd>
         </div>
-        <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="9" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="10" r="2.5"/><path d="M15.5 14.5A4.5 4.5 0 0 1 21 19"/></svg></div>
-          <h3>Your rule</h3>
-          <p>Two of you, or a group of up to 8. Open when everyone's there, or when any 3 of 5 are.</p>
-        </div>
+        </dl>
+      </div>
+      <div>
+        <div class="sheet" aria-hidden="true"><div class="print" style="--i:0"><picture><source type="image/avif" srcset="img/p/01-360.avif 360w, img/p/01-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="img/p/01-360.jpg" srcset="img/p/01-360.jpg 360w, img/p/01-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:1"><picture><source type="image/avif" srcset="img/p/13-360.avif 360w, img/p/13-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="img/p/13-360.jpg" srcset="img/p/13-360.jpg 360w, img/p/13-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:2"><picture><source type="image/avif" srcset="img/p/07-360.avif 360w, img/p/07-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="img/p/07-360.jpg" srcset="img/p/07-360.jpg 360w, img/p/07-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:3"><picture><source type="image/avif" srcset="img/p/10-360.avif 360w, img/p/10-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="img/p/10-360.jpg" srcset="img/p/10-360.jpg 360w, img/p/10-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:4"><picture><source type="image/avif" srcset="img/p/12-360.avif 360w, img/p/12-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="img/p/12-360.jpg" srcset="img/p/12-360.jpg 360w, img/p/12-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:5"><picture><source type="image/avif" srcset="img/p/04-360.avif 360w, img/p/04-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="img/p/04-360.jpg" srcset="img/p/04-360.jpg 360w, img/p/04-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:6"><picture><source type="image/avif" srcset="img/p/14-360.avif 360w, img/p/14-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="img/p/14-360.jpg" srcset="img/p/14-360.jpg 360w, img/p/14-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:7"><picture><source type="image/avif" srcset="img/p/16-360.avif 360w, img/p/16-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="img/p/16-360.jpg" srcset="img/p/16-360.jpg 360w, img/p/16-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:8"><picture><source type="image/avif" srcset="img/p/02-360.avif 360w, img/p/02-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="img/p/02-360.jpg" srcset="img/p/02-360.jpg 360w, img/p/02-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div></div>
       </div>
     </div>
   </section>
 
-  <section id="made-for">
+  <section class="section" id="made-for" aria-labelledby="made-for-h">
     <div class="wrap">
-      <p class="eyebrow">Made for</p>
-      <h2>Trips, couples, nights out and the reunion you keep planning.</h2>
-      <div class="grid-3">
-        <a class="card" href="shared-trip-album/">
-          <h3>Friends' trips</h3>
-          <p>Everyone shoots, nobody sees until you're home and together. One album, the whole group's view of the trip.</p>
-          <span class="more">Shared trip albums →</span>
-        </a>
-        <a class="card" href="long-distance-photo-app/">
-          <h3>Long distance</h3>
-          <p>Fill an album while you're apart and open it the moment you're back in the same room.</p>
-          <span class="more">For long-distance couples →</span>
-        </a>
-        <a class="card" href="disposable-camera-app/">
-          <h3>Nights out</h3>
-          <p>The disposable-camera feeling, without the wait for prints or the cost of film.</p>
-          <span class="more">A disposable camera app →</span>
-        </a>
-        <a class="card" href="hen-and-stag-do-photos/">
-          <h3>Hen and stag dos</h3>
-          <p>A disposable-camera weekend on your phones. Nothing gets posted, and it all opens at the reunion.</p>
-          <span class="more">For hens and stags →</span>
-        </a>
-        <a class="card" href="festival-photo-album/">
-          <h3>Festivals</h3>
-          <p>Shoot all weekend, see nothing, then open the whole group's festival together on the way home.</p>
-          <span class="more">Festival photo albums →</span>
-        </a>
-        <a class="card" href="digicam-camera-app/">
-          <h3>The digicam look</h3>
-          <p>Warm, grainy early-2000s photos straight from the camera, with the orange date if you want it.</p>
-          <span class="more">A digicam camera app →</span>
-        </a>
-        <a class="card" href="private-shared-photo-album/">
-          <h3>Private albums</h3>
-          <p>No accounts and no cloud copy. Photos go straight from phone to phone when you meet.</p>
-          <span class="more">A private shared album →</span>
-        </a>
-        <a class="card" href="photo-time-capsule-app/">
-          <h3>Time capsules</h3>
-          <p>Seal photos and notes for the next reunion. It opens when you're together, not on a date.</p>
-          <span class="more">A photo time capsule →</span>
-        </a>
-        <a class="card" href="couples-photo-app/">
-          <h3>Couples</h3>
-          <p>An album for two, filled while you're apart and opened together, with notes that open with it.</p>
-          <span class="more">For couples →</span>
-        </a>
-        <a class="card" href="icloud-shared-album-alternative/">
-          <h3>Shared album alternatives</h3>
-          <p>How Two-Key differs from iCloud and Google Photos shared albums, and when each one fits.</p>
-          <span class="more">Compare shared albums →</span>
-        </a>
-      </div>
+      <div class="section-head"><h2 id="made-for-h">Trips, couples, nights out and the reunion you keep planning.</h2></div>
+      <ul class="guides">
+        <li><a href="shared-trip-album/">
+          <span class="guide-title">A shared trip album for friends</span>
+          <span class="guide-text">Everyone shoots, nobody sees until you're home and together. One album, the whole group's view of the trip.</span>
+        </a></li>
+        <li><a href="long-distance-photo-app/">
+          <span class="guide-title">A photo app for long-distance couples</span>
+          <span class="guide-text">Fill an album while you're apart and open it the moment you're back in the same room.</span>
+        </a></li>
+        <li><a href="disposable-camera-app/">
+          <span class="guide-title">A disposable camera app with a film roll</span>
+          <span class="guide-text">The disposable-camera feeling, without the wait for prints or the cost of film.</span>
+        </a></li>
+        <li><a href="hen-and-stag-do-photos/">
+          <span class="guide-title">Hen and stag do photos, kept for the group</span>
+          <span class="guide-text">A disposable-camera weekend on your phones. Nothing gets posted, and it all opens at the reunion.</span>
+        </a></li>
+        <li><a href="festival-photo-album/">
+          <span class="guide-title">A festival photo album for your group</span>
+          <span class="guide-text">Shoot all weekend, see nothing, then open the whole group's festival together on the way home.</span>
+        </a></li>
+        <li><a href="digicam-camera-app/">
+          <span class="guide-title">A digicam camera app for iPhone</span>
+          <span class="guide-text">Warm, grainy early-2000s photos straight from the camera, with the orange date if you want it.</span>
+        </a></li>
+        <li><a href="private-shared-photo-album/">
+          <span class="guide-title">A private shared photo album with no cloud</span>
+          <span class="guide-text">No accounts and no cloud copy. Photos go straight from phone to phone when you meet.</span>
+        </a></li>
+        <li><a href="photo-time-capsule-app/">
+          <span class="guide-title">A photo time capsule that opens when you meet</span>
+          <span class="guide-text">Seal photos and notes for the next reunion. It opens when you're together, not on a date.</span>
+        </a></li>
+        <li><a href="couples-photo-app/">
+          <span class="guide-title">A photo album app for couples</span>
+          <span class="guide-text">An album for two, filled while you're apart and opened together, with notes that open with it.</span>
+        </a></li>
+        <li><a href="icloud-shared-album-alternative/">
+          <span class="guide-title">An alternative to iCloud and Google Photos shared albums</span>
+          <span class="guide-text">How Two-Key differs from iCloud and Google Photos shared albums, and when each one fits.</span>
+        </a></li>
+      </ul>
     </div>
   </section>
 
-  <section id="privacy">
+  <section class="section" id="privacy" aria-labelledby="privacy-h">
     <div class="wrap">
-      <div class="band">
-        <h2>Private by design, not by promise.</h2>
-        <p>The album is locked with a key that's split between your phones. Nobody can open it alone, and there's no server for it to leak from.</p>
+      <div class="darkroom">
+        <div>
+          <h2 id="privacy-h">Private by design, not by promise.</h2>
+          <p>The album is locked with a key that's split between your phones. Nobody can open it alone, and there's no server for it to leak from.</p>
+        </div>
         <ul>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>End-to-end encrypted the moment a photo is taken</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>No accounts, no servers, no ads</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Photos travel straight from phone to phone when you meet</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Hidden from screen recordings, and everyone's told about screenshots</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>End-to-end encrypted the moment a photo is taken</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>No accounts, no servers, no ads</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Photos travel straight from phone to phone when you meet</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Hidden from screen recordings, and everyone's told about screenshots</span></li>
         </ul>
       </div>
     </div>
   </section>
 
-  <section>
-    <div class="narrow">
-      <h2>Questions</h2>
+  <section class="section" aria-labelledby="faq-h">
+    <div class="wrap faq">
+      <div class="section-head"><h2 id="faq-h">Questions</h2></div>
       <details>
         <summary>How does a Two-Key album open?</summary>
         <p>Every member's phone holds a piece of the album's key. When enough of you are in the same place with the app open, the pieces combine and the album opens on everyone's phone. When you go your separate ways, it locks again.</p>

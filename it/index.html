@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Two-Key: l’album fotografico condiviso che si apre solo insieme</title>
 <meta name="description" content="Un album fotografico condiviso per coppie e amici che resta sigillato finché non siete di nuovo insieme. Privato, crittografato end-to-end, presto su iPhone.">
 <meta name="robots" content="max-image-preview:large">
@@ -32,7 +32,9 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Two-Key: the photo album you can only open together">
 <meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.classList.add("js")</script>
 <link rel="stylesheet" href="../style.css">
+<script src="../site.js" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -163,9 +165,10 @@
 </script>
 </head>
 <body>
+<a class="skip" href="#main">Vai al contenuto</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="wordmark" href="../it/" aria-label="Two-Key"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="7.5" cy="12" r="3.5"/><path d="M11 12h10M17 12v3M20 12v2"/></svg>Two-Key</a>
+    <a class="wordmark" href="../it/"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="23" fill="#2F5D46"/><path fill="#F5F1EA" d="M48.5 18.05A22 22 0 0 0 40.8 60L36 82H48.5Z"/><path fill="#F5F1EA" d="M51.5 18.05A22 22 0 0 1 59.2 60L64 82H51.5Z"/></svg>Two-Key</a>
     <nav aria-label="Main">
       <a href="#how-it-works">Come funziona</a>
       <a class="optional" href="#privacy">Privacy</a>
@@ -174,101 +177,142 @@
   </div>
 </header>
 
-<main>
+<main id="main">
   <section class="hero">
     <div class="wrap">
       <div>
-        <p class="eyebrow">Per coppie e gruppi di amici</p>
         <h1>L’album fotografico che si apre solo insieme.</h1>
         <p class="lede">Scatta ora. Guardate le foto quando sarete di nuovo nello stesso posto. Two-Key tiene ogni scatto sigillato finché non vi ritrovate in numero sufficiente, poi si apre su tutti i telefoni insieme.</p>
-        <div class="cta">
-          <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>Presto su iPhone</span>
+        <div class="pills">
+          <span class="pill soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>Presto su iPhone</span>
           <span class="pill founding"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="7.5" cy="12" r="3.5"/><path d="M11 12h10M17 12v3M20 12v2"/></svg>Gratis per sempre per i primi 10.000 download</span>
-          <a class="button secondary" href="#how-it-works">Scopri come funziona</a>
+        </div>
+        <div class="cta">
+          <a class="button quiet" href="#how-it-works">Scopri come funziona</a>
         </div>
       </div>
-      <div class="phone" role="img" aria-label="L’app Two-Key che mostra un album sigillato chiamato Lisbona con 23 foto in attesa, che si apre quando 3 amici su 4 sono insieme">
-        <div class="title">Lisbona</div>
-        <div class="sub">Con Sam, Jo + 1</div>
-        <div class="rule"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Si apre quando 3 su 4 sono insieme</div>
-        <div class="count"><b>23</b><span>foto in attesa</span></div>
-        <div class="tiles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        <div class="open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="9" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="10" r="2.5"/><path d="M15.5 14.5A4.5 4.5 0 0 1 21 19"/></svg>Apri insieme</div>
+      <div>
+        <div class="album" data-demo data-need="3" data-state="sealed" style="--progress:0.33"
+             data-here="{n} su {m} qui" data-waiting="In attesa degli altri" data-opened="Aperto insieme">
+          <div class="album-head">
+            <div>
+              <div class="album-title">Lisbona</div>
+              <div class="album-rule">Si apre quando 3 su 4 sono insieme</div>
+            </div>
+            <svg class="keyhole" viewBox="0 0 100 100" aria-hidden="true"><path class="half left" fill="currentColor" d="M48.5 18.05A22 22 0 0 0 40.8 60L36 82H48.5Z"/><path class="half right" fill="currentColor" d="M51.5 18.05A22 22 0 0 1 59.2 60L64 82H51.5Z"/></svg>
+          </div>
+          <div class="prints" aria-hidden="true"><div class="print" style="--i:0"><picture><source type="image/avif" srcset="../img/p/00-360.avif 360w, ../img/p/00-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/00-360.jpg" srcset="../img/p/00-360.jpg 360w, ../img/p/00-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:1"><picture><source type="image/avif" srcset="../img/p/03-360.avif 360w, ../img/p/03-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/03-360.jpg" srcset="../img/p/03-360.jpg 360w, ../img/p/03-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:2"><picture><source type="image/avif" srcset="../img/p/02-360.avif 360w, ../img/p/02-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/02-360.jpg" srcset="../img/p/02-360.jpg 360w, ../img/p/02-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:3"><picture><source type="image/avif" srcset="../img/p/05-360.avif 360w, ../img/p/05-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/05-360.jpg" srcset="../img/p/05-360.jpg 360w, ../img/p/05-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:4"><picture><source type="image/avif" srcset="../img/p/06-360.avif 360w, ../img/p/06-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/06-360.jpg" srcset="../img/p/06-360.jpg 360w, ../img/p/06-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:5"><picture><source type="image/avif" srcset="../img/p/08-360.avif 360w, ../img/p/08-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/08-360.jpg" srcset="../img/p/08-360.jpg 360w, ../img/p/08-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:6"><picture><source type="image/avif" srcset="../img/p/09-360.avif 360w, ../img/p/09-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/09-360.jpg" srcset="../img/p/09-360.jpg 360w, ../img/p/09-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:7"><picture><source type="image/avif" srcset="../img/p/11-360.avif 360w, ../img/p/11-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/11-360.jpg" srcset="../img/p/11-360.jpg 360w, ../img/p/11-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div><div class="print" style="--i:8"><picture><source type="image/avif" srcset="../img/p/15-360.avif 360w, ../img/p/15-720.avif 720w" sizes="(max-width: 520px) 30vw, 150px"><img src="../img/p/15-360.jpg" srcset="../img/p/15-360.jpg 360w, ../img/p/15-720.jpg 720w" sizes="(max-width: 520px) 30vw, 150px" width="360" height="360" alt="" loading="eager" decoding="async"></picture></div></div>
+          <p class="album-stats"><span>9 nuove dall’ultima volta</span><span>41 giorni lontani</span></p>
+          <ul class="friends" aria-label="Con Sam, Jo + 1">
+          <li><span class="friend" data-friend="you" aria-pressed="true"><span class="face" aria-hidden="true">T</span>Tu<span class="tick">Qui</span></span></li>
+          <li><button type="button" class="friend" data-friend="sam" aria-pressed="false"><span class="face" aria-hidden="true">S</span>Sam<span class="tick" aria-hidden="true">Qui</span></button></li>
+          <li><button type="button" class="friend" data-friend="jo" aria-pressed="false"><span class="face" aria-hidden="true">J</span>Jo<span class="tick" aria-hidden="true">Qui</span></button></li>
+          <li><button type="button" class="friend" data-friend="alex" aria-pressed="false"><span class="face" aria-hidden="true">A</span>Alex<span class="tick" aria-hidden="true">Qui</span></button></li>
+          </ul>
+          <div class="open-row needs-js">
+            <p class="album-status" role="status" data-status>1 su 3 qui</p>
+            <button type="button" class="button" data-open disabled>Apri insieme</button>
+          </div>
+        </div>
+        <p class="try-hint needs-js">Provalo: tocca i tuoi amici per farli arrivare.</p>
       </div>
     </div>
   </section>
 
-  <section id="how-it-works">
+  <section class="section" id="how-it-works" aria-labelledby="how-h">
     <div class="wrap">
-      <p class="eyebrow">Come funziona</p>
-      <h2>Scattate separati. Aprite insieme.</h2>
-      <div class="grid-3">
-        <div class="card">
-          <div class="step-number">1</div>
+      <div class="section-head"><h2 id="how-h">Scattate separati. Aprite insieme.</h2></div>
+      <ol class="steps">
+        <li>
           <h3>Si crea di persona</h3>
           <p>Chi crea l’album mostra un codice e tutti i presenti lo scansionano. Solo chi era lì può farne parte.</p>
-        </div>
-        <div class="card">
-          <div class="step-number">2</div>
+        </li>
+        <li>
           <h3>Aggiungi foto quando vuoi</h3>
           <p>Scattale con la fotocamera dell’app o aggiungile dalla libreria. Vengono sigillate subito. Nemmeno tu puoi sbirciare.</p>
-        </div>
-        <div class="card">
-          <div class="step-number">3</div>
+        </li>
+        <li>
           <h3>Ritrovatevi per aprirlo</h3>
           <p>Quando siete insieme in numero sufficiente, l’album si apre su tutti i telefoni e mostra le novità. Separatevi e si richiude.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="rule-h">
+    <div class="wrap rule">
+      <div class="section-head">
+        <h2 id="rule-h">La vostra regola</h2>
+        <p>In due o in un gruppo fino a 8. Si apre quando ci siete tutti, o quando ci sono 3 su 5.</p>
+      </div>
+      <div class="rule-panel" data-rule data-both="Si apre quando siete insieme voi due" data-all="Si apre quando siete tutti e {n} insieme"
+           data-any="Si apre quando {n} su {m} sono insieme" data-people="{n} persone">
+        <div class="people" aria-hidden="true"><span class="person needed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span><span class="person needed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span><span class="person needed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span><span class="person"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span><span class="person"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span></div>
+        <p class="rule-sentence" aria-live="polite">Si apre quando 3 su 5 sono insieme</p>
+        <div class="needs-js">
+          <fieldset class="segmented">
+            <legend class="visually-hidden">Scegli quanti di voi devono essere insieme.</legend>
+            <label><input type="radio" name="rule-mode" value="all">Tutti insieme</label>
+            <label><input type="radio" name="rule-mode" value="most" checked>La maggior parte di voi</label>
+          </fieldset>
+          <div class="size-row">
+            <label for="rule-size">Dimensione del gruppo</label>
+            <input type="range" id="rule-size" min="2" max="8" value="5" step="1" aria-valuetext="5 persone">
+            <output for="rule-size">5 persone</output>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section>
-    <div class="wrap">
-      <p class="eyebrow">Cosa c’è dentro</p>
-      <h2>Piccoli dettagli che lo fanno sembrare un rullino.</h2>
-      <div class="grid-2">
-        <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-2.5h6L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <h3>Una fotocamera digicam</h3>
-          <p>Un look caldo e granuloso dei primi anni 2000, alla massima risoluzione del tuo iPhone e con tutti gli obiettivi. Aggiungi la data arancione luminosa, se vuoi.</p>
+  <section class="section" aria-labelledby="inside-h">
+    <div class="wrap inside">
+      <div>
+        <div class="section-head"><h2 id="inside-h">Piccoli dettagli che lo fanno sembrare un rullino.</h2></div>
+        <dl class="features">
+        <div class="feature">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-2.5h6L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
+          <dt>Una fotocamera digicam</dt>
+          <dd>Un look caldo e granuloso dei primi anni 2000, alla massima risoluzione del tuo iPhone e con tutti gli obiettivi. Aggiungi la data arancione luminosa, se vuoi.</dd>
         </div>
-        <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 4v16M16 4v16M4 9h4M4 15h4M16 9h4M16 15h4"/></svg></div>
-          <h3>Modalità rullino</h3>
-          <p>Datti 12, 24 o 36 scatti per un viaggio, come una macchina usa e getta. Il rullino si sviluppa quando siete di nuovo insieme.</p>
+        <div class="feature">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 4v16M16 4v16M4 9h4M4 15h4M16 9h4M16 15h4"/></svg></div>
+          <dt>Modalità rullino</dt>
+          <dd>Datti 12, 24 o 36 scatti per un viaggio, come una macchina usa e getta. Il rullino si sviluppa quando siete di nuovo insieme.</dd>
         </div>
-        <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="6" width="17" height="12" rx="2"/><path d="m4 7 8 6 8-6"/></svg></div>
-          <h3>Note sigillate</h3>
-          <p>Scrivi qualche riga per quando vi rivedrete. Si aprono con le foto, firmate e datate.</p>
+        <div class="feature">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="6" width="17" height="12" rx="2"/><path d="m4 7 8 6 8-6"/></svg></div>
+          <dt>Note sigillate</dt>
+          <dd>Scrivi qualche riga per quando vi rivedrete. Si aprono con le foto, firmate e datate.</dd>
         </div>
-        <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="9" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="10" r="2.5"/><path d="M15.5 14.5A4.5 4.5 0 0 1 21 19"/></svg></div>
-          <h3>La vostra regola</h3>
-          <p>In due o in un gruppo fino a 8. Si apre quando ci siete tutti, o quando ci sono 3 su 5.</p>
-        </div>
+        </dl>
+      </div>
+      <div>
+        <div class="sheet" aria-hidden="true"><div class="print" style="--i:0"><picture><source type="image/avif" srcset="../img/p/01-360.avif 360w, ../img/p/01-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/01-360.jpg" srcset="../img/p/01-360.jpg 360w, ../img/p/01-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:1"><picture><source type="image/avif" srcset="../img/p/13-360.avif 360w, ../img/p/13-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/13-360.jpg" srcset="../img/p/13-360.jpg 360w, ../img/p/13-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:2"><picture><source type="image/avif" srcset="../img/p/07-360.avif 360w, ../img/p/07-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/07-360.jpg" srcset="../img/p/07-360.jpg 360w, ../img/p/07-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:3"><picture><source type="image/avif" srcset="../img/p/10-360.avif 360w, ../img/p/10-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/10-360.jpg" srcset="../img/p/10-360.jpg 360w, ../img/p/10-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:4"><picture><source type="image/avif" srcset="../img/p/12-360.avif 360w, ../img/p/12-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/12-360.jpg" srcset="../img/p/12-360.jpg 360w, ../img/p/12-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:5"><picture><source type="image/avif" srcset="../img/p/04-360.avif 360w, ../img/p/04-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/04-360.jpg" srcset="../img/p/04-360.jpg 360w, ../img/p/04-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:6"><picture><source type="image/avif" srcset="../img/p/14-360.avif 360w, ../img/p/14-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/14-360.jpg" srcset="../img/p/14-360.jpg 360w, ../img/p/14-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:7"><picture><source type="image/avif" srcset="../img/p/16-360.avif 360w, ../img/p/16-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/16-360.jpg" srcset="../img/p/16-360.jpg 360w, ../img/p/16-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="print" style="--i:8"><picture><source type="image/avif" srcset="../img/p/02-360.avif 360w, ../img/p/02-720.avif 720w" sizes="(max-width: 880px) 31vw, 200px"><img src="../img/p/02-360.jpg" srcset="../img/p/02-360.jpg 360w, ../img/p/02-720.jpg 720w" sizes="(max-width: 880px) 31vw, 200px" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div></div>
       </div>
     </div>
   </section>
 
-  <section id="privacy">
+  <section class="section" id="privacy" aria-labelledby="privacy-h">
     <div class="wrap">
-      <div class="band">
-        <h2>Privato per come è fatto, non per promessa.</h2>
-        <p>L’album è chiuso con una chiave divisa tra i vostri telefoni. Nessuno può aprirlo da solo, e non c’è nessun server da cui possa trapelare.</p>
+      <div class="darkroom">
+        <div>
+          <h2 id="privacy-h">Privato per come è fatto, non per promessa.</h2>
+          <p>L’album è chiuso con una chiave divisa tra i vostri telefoni. Nessuno può aprirlo da solo, e non c’è nessun server da cui possa trapelare.</p>
+        </div>
         <ul>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Crittografato end-to-end dal momento dello scatto</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Niente account, niente server, niente pubblicità</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Le foto passano direttamente da un telefono all’altro quando vi incontrate</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Nascosto nelle registrazioni dello schermo, e tutti vengono avvisati degli screenshot</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Crittografato end-to-end dal momento dello scatto</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Niente account, niente server, niente pubblicità</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Le foto passano direttamente da un telefono all’altro quando vi incontrate</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Nascosto nelle registrazioni dello schermo, e tutti vengono avvisati degli screenshot</span></li>
         </ul>
       </div>
     </div>
   </section>
 
-  <section>
-    <div class="narrow">
-      <h2>Domande</h2>
+  <section class="section" aria-labelledby="faq-h">
+    <div class="wrap faq">
+      <div class="section-head"><h2 id="faq-h">Domande</h2></div>
       <details>
         <summary>Come si apre un album di Two-Key?</summary>
         <p>Il telefono di ogni membro ha un pezzo della chiave dell’album. Quando siete abbastanza nello stesso posto con l’app aperta, i pezzi si uniscono e l’album si apre su tutti i telefoni. Quando vi separate, si richiude.</p>
