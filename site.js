@@ -62,6 +62,7 @@
     var size = rule.querySelector("input[type=range]");
     var output = rule.querySelector("output");
     var sentence = rule.querySelector(".rule-sentence");
+    var detail = rule.querySelector(".rule-detail");
     var people = rule.querySelector(".people");
     var template = people.firstElementChild.cloneNode(true);
     template.classList.remove("needed");
@@ -70,10 +71,14 @@
       var n = Number(size.value);
       var mode = rule.querySelector("input[name=rule-mode]:checked").value;
       var needed = mode === "all" ? n : Math.floor(n / 2) + 1;
-      var text = n === 2 ? rule.dataset.both
-        : mode === "all" ? fill(rule.dataset.all, n)
-        : fill(rule.dataset.any, needed, n);
-      sentence.textContent = text;
+      // Lead with "most of you"; the count is only the supporting detail.
+      if (n === 2 || mode === "all") {
+        sentence.textContent = n === 2 ? rule.dataset.both : fill(rule.dataset.all, n);
+        detail.textContent = rule.dataset.reunion;
+      } else {
+        sentence.textContent = rule.dataset.most;
+        detail.textContent = fill(rule.dataset.detail, needed, n);
+      }
       output.textContent = fill(rule.dataset.people, n);
       size.setAttribute("aria-valuetext", output.textContent);
       while (people.children.length < n) people.appendChild(template.cloneNode(true));

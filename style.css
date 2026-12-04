@@ -118,7 +118,8 @@ p { margin: 0 0 14px; }
 }
 .album-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
 .album-title { font-family: var(--serif); font-size: clamp(26px, 3.4vw, 32px); line-height: 1.05; }
-.album-rule { font-size: 14px; color: var(--room-muted); margin-top: 6px; }
+.album-rule { font-size: 14px; color: var(--room-muted); margin: 6px 0 0; }
+.album-rule span { display: block; font-size: 13px; opacity: .75; margin-top: 2px; }
 .album .keyhole { width: 52px; height: 52px; flex: none; color: var(--room-ink); }
 .album .keyhole .left { transform: translateX(calc((1 - var(--progress, 0)) * -9px)); }
 .album .keyhole .right { transform: translateX(calc((1 - var(--progress, 0)) * 9px)); }
@@ -177,7 +178,9 @@ html:not(.js) .friend { cursor: default; }
 .person svg { width: 22px; height: 22px; color: var(--muted); }
 .person.needed { background: var(--accent); box-shadow: none; }
 .person.needed svg { color: var(--on-accent); }
-.rule-sentence { font: 500 clamp(24px, 3vw, 32px)/1.15 var(--serif); letter-spacing: -0.01em; min-height: 2.3em; margin: 0 0 24px; }
+.rule-text { margin: 0 0 24px; }
+.rule-sentence { font: 500 clamp(24px, 3vw, 32px)/1.15 var(--serif); letter-spacing: -0.01em; min-height: 2.3em; margin: 0; }
+.rule-detail { color: var(--muted); margin: 6px 0 0; min-height: 1.5em; }
 .segmented { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; border-radius: 999px; background: var(--accent-soft); border: 0; margin: 0 0 22px; min-width: 0; }
 .segmented legend { padding: 0; }
 .segmented label { position: relative; display: flex; align-items: center; justify-content: center; text-align: center; min-height: 44px; padding: 6px 12px; border-radius: 999px; font-weight: 600; font-size: 15px; line-height: 1.2; cursor: pointer; color: var(--muted); }

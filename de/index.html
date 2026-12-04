@@ -197,7 +197,7 @@
           <div class="album-head">
             <div>
               <div class="album-title">Lissabon</div>
-              <div class="album-rule">Öffnet, wenn beliebige 3 von 4 zusammen sind</div>
+              <p class="album-rule">Öffnet, wenn die meisten von euch zusammen sind<span>Beliebige 3 von 4 können es öffnen</span></p>
             </div>
             <svg class="keyhole" viewBox="0 0 100 100" aria-hidden="true"><path class="half left" fill="currentColor" d="M48.5 18.05A22 22 0 0 0 40.8 60L36 82H48.5Z"/><path class="half right" fill="currentColor" d="M51.5 18.05A22 22 0 0 1 59.2 60L64 82H51.5Z"/></svg>
           </div>
@@ -243,12 +243,16 @@
     <div class="wrap rule">
       <div class="section-head">
         <h2 id="rule-h">Eure Regel</h2>
-        <p>Zu zweit oder als Gruppe mit bis zu 8 Leuten. Öffnen, wenn alle da sind, oder wenn 3 von 5 da sind.</p>
+        <p>Zu zweit oder als Gruppe mit bis zu 8 Leuten. Öffnen, wenn alle da sind, oder wenn die meisten von euch da sind, etwa 3 von 5.</p>
       </div>
       <div class="rule-panel" data-rule data-both="Öffnet, wenn ihr beide zusammen seid" data-all="Öffnet, wenn alle {n} von euch zusammen sind"
-           data-any="Öffnet, wenn beliebige {n} von {m} zusammen sind" data-people="{n} Personen">
+           data-most="Öffnet, wenn die meisten von euch zusammen sind" data-detail="Beliebige {n} von {m} können es öffnen" data-reunion="Das komplette Wiedersehen"
+           data-people="{n} Personen">
         <div class="people" aria-hidden="true"><span class="person needed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span><span class="person needed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span><span class="person needed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span><span class="person"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span><span class="person"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span></div>
-        <p class="rule-sentence" aria-live="polite">Öffnet, wenn beliebige 3 von 5 zusammen sind</p>
+        <div class="rule-text" aria-live="polite">
+          <p class="rule-sentence">Öffnet, wenn die meisten von euch zusammen sind</p>
+          <p class="rule-detail">Beliebige 3 von 5 können es öffnen</p>
+        </div>
         <div class="needs-js">
           <fieldset class="segmented">
             <legend class="visually-hidden">Wähle, wie viele von euch zusammen sein müssen.</legend>

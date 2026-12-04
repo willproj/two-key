@@ -197,7 +197,7 @@
           <div class="album-head">
             <div>
               <div class="album-title">리스본</div>
-              <div class="album-rule">4명 중 3명이 모이면 열려요</div>
+              <p class="album-rule">과반수가 모이면 열려요<span>4명 중 아무나 3명이면 열 수 있어요</span></p>
             </div>
             <svg class="keyhole" viewBox="0 0 100 100" aria-hidden="true"><path class="half left" fill="currentColor" d="M48.5 18.05A22 22 0 0 0 40.8 60L36 82H48.5Z"/><path class="half right" fill="currentColor" d="M51.5 18.05A22 22 0 0 1 59.2 60L64 82H51.5Z"/></svg>
           </div>
@@ -243,12 +243,16 @@
     <div class="wrap rule">
       <div class="section-head">
         <h2 id="rule-h">우리만의 규칙</h2>
-        <p>둘이서, 또는 최대 8명 그룹으로. 모두 모였을 때 열거나, 5명 중 3명만 모여도 열 수 있어요.</p>
+        <p>둘이서, 또는 최대 8명 그룹으로. 모두 모였을 때 열거나, 과반수(예: 5명 중 3명)만 모여도 열 수 있어요.</p>
       </div>
       <div class="rule-panel" data-rule data-both="두 사람이 함께 있으면 열려요" data-all="{n}명 모두 모이면 열려요"
-           data-any="{m}명 중 {n}명이 모이면 열려요" data-people="{n}명">
+           data-most="과반수가 모이면 열려요" data-detail="{m}명 중 아무나 {n}명이면 열 수 있어요" data-reunion="모두 모인 재회"
+           data-people="{n}명">
         <div class="people" aria-hidden="true"><span class="person needed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span><span class="person needed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span><span class="person needed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span><span class="person"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span><span class="person"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span></div>
-        <p class="rule-sentence" aria-live="polite">5명 중 3명이 모이면 열려요</p>
+        <div class="rule-text" aria-live="polite">
+          <p class="rule-sentence">과반수가 모이면 열려요</p>
+          <p class="rule-detail">5명 중 아무나 3명이면 열 수 있어요</p>
+        </div>
         <div class="needs-js">
           <fieldset class="segmented">
             <legend class="visually-hidden">몇 명이 모여야 열릴지 정하세요.</legend>
